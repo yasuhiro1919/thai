@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🇹🇭 タイ語頻出単語集 ─ タイ旅行前に覚えたい2000語</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#fdf8f0;--warm:#fff9f0;--surface:#ffffff;--surface2:#f7f0e6;
+  --border:#e8d8c0;--border2:#d4c4a8;
+  --gold:#c8860a;--gold2:#f0a820;--gold-bg:#fdf3dc;
+  --teal:#1a7a6e;--teal2:#2a9d8f;--teal-bg:#e8f7f5;
+  --red:#c0392b;--red-bg:#fdf0ee;
+  --text:#2c1810;--text2:#6b4c35;--text3:#9e7d60;--text4:#c4a882;
+  --shadow:rgba(100,60,20,0.12);
+  --r:12px;--r2:8px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Zen Kaku Gothic New','Noto Sans Thai',sans-serif;background:var(--cream);color:var(--text);line-height:1.6;font-size:15px;}
+
+/* ─── HERO ─────────────────────────────── */
+.hero{background:linear-gradient(160deg,#1a3a2a 0%,#2d5a3a 40%,#1a4a3a 70%,#0d2a1e 100%);min-height:220px;padding:48px 24px 40px;text-align:center;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(240,168,32,.15) 0%,transparent 60%),radial-gradient(ellipse at 70% 30%,rgba(26,122,110,.2) 0%,transparent 50%);pointer-events:none;}
+.hero-deco{position:absolute;font-size:8rem;opacity:.06;pointer-events:none;}
+.hero-deco.tl{top:-20px;left:-10px;}
+.hero-deco.br{bottom:-20px;right:-10px;}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(240,168,32,.2);border:1px solid rgba(240,168,32,.4);color:var(--gold2);font-size:.72rem;font-weight:700;letter-spacing:2px;padding:4px 14px;border-radius:100px;margin-bottom:18px;}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,5vw,2.8rem);color:#fff;margin-bottom:6px;font-style:italic;}
+.hero h1 span{color:var(--gold2);}
+.hero-sub{color:rgba(255,255,255,.65);font-size:.88rem;font-weight:300;margin-bottom:24px;}
+.hero-stats{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;}
+.hstat{text-align:center;}
+.hstat-n{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--gold2);}
+.hstat-l{font-size:.72rem;color:rgba(255,255,255,.5);margin-top:1px;}
+
+/* ─── THEORY BANNER ────────────────────── */
+.theory{background:linear-gradient(135deg,var(--teal-bg) 0%,#f0faf8 100%);border-top:3px solid var(--teal2);border-bottom:1px solid #b8e0da;padding:24px 20px;}
+.theory-inner{max-width:800px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;}
+.theory-icon{font-size:2rem;margin-top:3px;}
+.theory h2{font-size:1rem;font-weight:700;color:var(--teal);margin-bottom:7px;}
+.theory p{font-size:.83rem;color:var(--text2);line-height:1.65;margin-bottom:6px;}
+.theory p:last-child{margin-bottom:0;}
+.thl{color:var(--teal);font-weight:700;}
+.thw{color:var(--gold);font-weight:700;}
+
+/* ─── CONTROLS ──────────────────────────── */
+.ctrl{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 18px;position:sticky;top:0;z-index:300;box-shadow:0 2px 12px var(--shadow);}
+.ctrl-inner{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+.srch-wrap{flex:1;min-width:200px;position:relative;}
+.srch-wrap svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--text3);}
+.srch{width:100%;padding:10px 14px 10px 38px;border:1.5px solid var(--border);border-radius:100px;background:var(--cream);color:var(--text);font-family:inherit;font-size:.87rem;outline:none;transition:border-color .2s;}
+.srch:focus{border-color:var(--teal2);}
+.srch::placeholder{color:var(--text4);}
+.vbtns{display:flex;gap:5px;}
+.vbtn{width:36px;height:36px;border:1.5px solid var(--border);background:transparent;border-radius:var(--r2);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1rem;transition:all .18s;color:var(--text3);}
+.vbtn:hover{border-color:var(--teal2);color:var(--teal);}
+.vbtn.active{background:var(--teal);border-color:var(--teal);color:#fff;}
+.lvl-btns{display:flex;gap:5px;flex-wrap:wrap;}
+.lbtn{padding:7px 13px;border:1.5px solid var(--border);background:transparent;border-radius:100px;cursor:pointer;font-family:inherit;font-size:.78rem;font-weight:600;color:var(--text3);transition:all .18s;white-space:nowrap;}
+.lbtn:hover{border-color:var(--teal2);color:var(--teal);}
+.lbtn.active{background:var(--teal);border-color:var(--teal);color:#fff;}
+.stats-bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+.scount{font-size:.78rem;color:var(--text3);white-space:nowrap;}
+.prog-wrap{display:flex;align-items:center;gap:6px;white-space:nowrap;}
+.prog-bar{width:80px;height:7px;background:var(--border);border-radius:100px;overflow:hidden;}
+.prog-fill{height:100%;background:var(--teal2);border-radius:100px;transition:width .3s;}
+.prog-pct{font-size:.73rem;color:var(--teal);font-weight:700;}
+
+/* ─── CATEGORIES ────────────────────────── */
+.cats-wrap{background:var(--surface2);border-bottom:1px solid var(--border);padding:10px 18px;overflow-x:auto;}
+.cats{max-width:1200px;margin:0 auto;display:flex;gap:6px;min-width:max-content;}
+.cbtn{padding:7px 15px;border:1.5px solid var(--border);background:var(--surface);border-radius:100px;cursor:pointer;font-family:inherit;font-size:.8rem;font-weight:600;color:var(--text3);transition:all .18s;white-space:nowrap;}
+.cbtn:hover{border-color:var(--gold);color:var(--gold);}
+.cbtn.active{background:var(--gold);border-color:var(--gold);color:#fff;}
+.cbtn .cn{color:inherit;opacity:.7;font-size:.72rem;margin-left:3px;}
+
+/* ─── MAIN ──────────────────────────────── */
+.main{max-width:1200px;margin:0 auto;padding:22px 18px 60px;}
+
+/* LIST VIEW */
+.list-view{display:flex;flex-direction:column;gap:6px;}
+.lrow{background:var(--surface);border:1px solid var(--border);border-radius:var(--r2);padding:14px 16px;display:grid;grid-template-columns:2.5rem 1fr 1fr 1fr 1fr 2fr auto;gap:12px;align-items:center;transition:box-shadow .18s,border-color .18s;animation:fIn .2s ease both;}
+.lrow:hover{border-color:var(--teal2);box-shadow:0 4px 16px var(--shadow);}
+.lrow.learned{background:linear-gradient(135deg,#f0faf8,#e8f5f2);border-color:#b0ddd5;}
+.lrow.hidden{display:none;}
+.lnum{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--text4);font-weight:600;text-align:right;}
+.lth{font-family:'Noto Sans Thai',sans-serif;font-size:1.2rem;font-weight:600;color:var(--text);line-height:1.2;}
+.lrom{font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--teal);font-weight:600;}
+.lkana{font-size:.82rem;color:var(--gold);font-weight:600;}
+.lmn{font-size:.85rem;color:var(--text2);}
+.lexbox{font-size:.75rem;color:var(--text3);font-style:italic;}
+.lexbox .exth{font-family:'Noto Sans Thai',sans-serif;color:var(--text);font-style:normal;font-size:.8rem;}
+.lbtns{display:flex;gap:4px;}
+
+/* GRID VIEW */
+.grid-view{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;}
+.gcard{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:18px;transition:box-shadow .2s,transform .2s,border-color .2s;animation:fIn .2s ease both;cursor:default;}
+.gcard:hover{box-shadow:0 8px 32px var(--shadow);transform:translateY(-2px);border-color:var(--teal2);}
+.gcard.learned{background:linear-gradient(160deg,#f0faf8,#fff);border-color:#a8d8d0;}
+.gcard.hidden{display:none;}
+.gc-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px;}
+.gc-lvl{font-size:.65rem;font-weight:700;padding:3px 8px;border-radius:100px;}
+.lv1{background:#fdf3dc;color:var(--gold);}
+.lv2{background:var(--teal-bg);color:var(--teal);}
+.lv3{background:#f0eef8;color:#7c6bb0;}
+.lv4{background:#f0f4f8;color:#5580a0;}
+.gc-cat{font-size:.67rem;color:var(--text4);font-weight:500;}
+.gc-num{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--text4);}
+.gc-th{font-family:'Noto Sans Thai',sans-serif;font-size:1.6rem;font-weight:700;color:var(--text);line-height:1.2;margin-bottom:4px;}
+.gc-rom{font-family:'JetBrains Mono',monospace;font-size:.8rem;color:var(--teal);font-weight:600;margin-bottom:3px;}
+.gc-kana{font-size:.88rem;color:var(--gold);font-weight:700;margin-bottom:8px;}
+.gc-mn{font-size:.88rem;color:var(--text2);margin-bottom:10px;min-height:20px;}
+.gc-ex{background:var(--cream);border-radius:var(--r2);padding:8px 10px;font-size:.77rem;}
+.gc-ex .exth{font-family:'Noto Sans Thai',sans-serif;font-size:.88rem;font-weight:600;color:var(--text);display:block;margin-bottom:2px;}
+.gc-ex .exk{color:var(--gold);display:block;font-size:.75rem;}
+.gc-ex .exj{color:var(--text3);display:block;font-size:.75rem;}
+.gc-btns{display:flex;justify-content:space-between;align-items:center;margin-top:10px;}
+
+/* FLASHCARD VIEW */
+.flash-view{max-width:500px;margin:0 auto;}
+.flash-progress{margin-bottom:20px;}
+.flash-prog-bar{height:8px;background:var(--border);border-radius:100px;overflow:hidden;margin-bottom:8px;}
+.flash-prog-fill{height:100%;background:linear-gradient(90deg,var(--teal2),var(--gold2));border-radius:100px;transition:width .3s;}
+.flash-info{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--text3);}
+.card-scene{perspective:1200px;height:320px;margin-bottom:20px;}
+.card-3d{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.4,0,.2,1);cursor:pointer;}
+.card-3d.flipped{transform:rotateY(180deg);}
+.card-face,.card-back{position:absolute;inset:0;backface-visibility:hidden;background:var(--surface);border:2px solid var(--border);border-radius:var(--r);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px;text-align:center;}
+.card-back{transform:rotateY(180deg);background:linear-gradient(160deg,#f0faf8,#fff);border-color:var(--teal2);}
+.card-face .cf-hint{font-size:.75rem;color:var(--text4);margin-bottom:auto;position:absolute;bottom:14px;}
+.card-face .cf-cat{font-size:.72rem;color:var(--text4);margin-bottom:12px;}
+.card-face .cf-th{font-family:'Noto Sans Thai',sans-serif;font-size:3.5rem;font-weight:700;color:var(--text);line-height:1.1;margin-bottom:8px;}
+.card-face .cf-rom{font-family:'JetBrains Mono',monospace;font-size:1rem;color:var(--teal);font-weight:600;}
+.card-back .cb-kana{font-size:1.3rem;font-weight:700;color:var(--gold);margin-bottom:10px;}
+.card-back .cb-mn{font-size:1.1rem;color:var(--text);font-weight:600;margin-bottom:14px;}
+.card-back .cb-ex{background:var(--cream);border-radius:var(--r2);padding:12px 14px;width:100%;text-align:left;}
+.card-back .cb-ex span{display:block;font-size:.8rem;}
+.card-back .cb-ex .exth{font-family:'Noto Sans Thai',sans-serif;font-size:.95rem;font-weight:600;color:var(--text);}
+.card-back .cb-ex .exk{color:var(--gold);}
+.card-back .cb-ex .exj{color:var(--text3);}
+.flash-btns{display:flex;gap:10px;justify-content:center;margin-bottom:16px;}
+.fbtn{padding:12px 24px;border-radius:100px;font-family:inherit;font-size:.88rem;font-weight:700;cursor:pointer;border:none;transition:all .18s;}
+.fbtn-skip{background:var(--border);color:var(--text2);}
+.fbtn-skip:hover{background:#d8c8b0;}
+.fbtn-learn{background:var(--teal);color:#fff;}
+.fbtn-learn:hover{background:#15635a;}
+.flash-nav{display:flex;justify-content:center;gap:10px;}
+.fnbtn{padding:8px 18px;border:1.5px solid var(--border);background:transparent;border-radius:100px;font-family:inherit;font-size:.82rem;font-weight:600;cursor:pointer;color:var(--text3);transition:all .18s;}
+.fnbtn:hover{border-color:var(--teal2);color:var(--teal);}
+
+/* COMMON BUTTONS */
+.ibtn{width:30px;height:30px;border:1px solid var(--border);background:transparent;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:.78rem;color:var(--text3);transition:all .18s;padding:0;font-family:inherit;}
+.ibtn:hover{border-color:var(--teal2);color:var(--teal);}
+.ibtn.speak:hover{border-color:var(--teal2);background:var(--teal-bg);color:var(--teal);}
+.ibtn.star.on{color:var(--gold);border-color:var(--gold);}
+.ibtn.star:hover{color:var(--gold);border-color:var(--gold);}
+
+/* LEVEL BADGE inline */
+.lbadge{display:inline-block;font-size:.62rem;font-weight:700;padding:2px 6px;border-radius:4px;vertical-align:middle;}
+
+/* EMPTY STATE */
+.empty{text-align:center;padding:60px 20px;color:var(--text3);}
+.empty-icon{font-size:3rem;margin-bottom:12px;}
+
+/* SECTION HEADING */
+.sec-head{padding:14px 0 8px;display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+.sec-head h3{font-size:.92rem;font-weight:700;color:var(--text2);}
+.sec-head .line{flex:1;height:1px;background:var(--border);}
+.sec-head .cnt{font-size:.75rem;color:var(--text4);}
+
+@keyframes fIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+@media(max-width:900px){
+  .lrow{grid-template-columns:1.5rem 1fr 1fr 1.5fr auto;gap:8px;}
+  .lkana{display:none;}
+  .lexbox{display:none;}
+}
+@media(max-width:640px){
+  .lrow{grid-template-columns:1fr auto;gap:6px;}
+  .lnum,.lrom,.lmn{display:none;}
+  .grid-view{grid-template-columns:1fr 1fr;}
+  .gcard{padding:12px;}
+  .gc-th{font-size:1.3rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-deco tl">🌸</div>
+  <div class="hero-deco br">🐘</div>
+  <div class="hero-badge">🇹🇭 THAI VOCABULARY GUIDE</div>
+  <h1>タイ語で話しかけよう。<br><span>まず覚えたい頻出単語集</span></h1>
+  <div class="hero-sub">友人へのタイ旅行前プレゼント — 旅先で役立つ実用タイ語</div>
+  <div class="hero-stats">
+    <div class="hstat"><div class="hstat-n" id="totalWords">—</div><div class="hstat-l">収録単語数</div></div>
+    <div class="hstat"><div class="hstat-n">18</div><div class="hstat-l">カテゴリ</div></div>
+    <div class="hstat"><div class="hstat-n" id="learnedCount">0</div><div class="hstat-l">覚えた単語</div></div>
+    <div class="hstat"><div class="hstat-n">4</div><div class="hstat-l">学習モード</div></div>
+  </div>
+</div>
+
+<!-- THEORY -->
+<div class="theory">
+  <div class="theory-inner">
+    <div class="theory-icon">🔬</div>
+    <div>
+      <h2>「2000語でタイ語が話せる」は本当か？</h2>
+      <p>これは<span class="thl">おおむね正しい</span>です。言語学者 Paul Nation らの研究によると、言語の上位2000語は日常会話の<span class="thw">約90〜95%をカバー</span>します。タイ語も同様で、旅行・日常生活なら<span class="thw">1500〜2000語</span>が現実的な目標です。</p>
+      <p>ただし重要な注意点：タイ語は<span class="thl">声調言語（5声調）</span>なので、単語を覚えるだけでなく「音の高低パターン」もセットで覚えないと相手に通じません。声調付き発音記号（ローマ字）と一緒に覚えることが成功の鍵です。この単語集ではローマ字・カタカナ・例文をセットで掲載しています。</p>
+    </div>
+  </div>
+</div>
+
+<!-- CONTROLS -->
+<div class="ctrl">
+  <div class="ctrl-inner">
+    <div class="srch-wrap">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input class="srch" id="srch" placeholder="タイ語・日本語・ローマ字で検索..." oninput="applyFilter()">
+    </div>
+    <div class="vbtns">
+      <button class="vbtn active" id="vlist" onclick="setView('list')" title="リスト表示">☰</button>
+      <button class="vbtn" id="vgrid" onclick="setView('grid')" title="カード表示">⊞</button>
+      <button class="vbtn" id="vflash" onclick="setView('flash')" title="フラッシュカード">◈</button>
+    </div>
+    <div class="lvl-btns">
+      <button class="lbtn active" onclick="setLvl('all',this)">全レベル</button>
+      <button class="lbtn" onclick="setLvl('1',this)">★ 必須</button>
+      <button class="lbtn" onclick="setLvl('2',this)">★★ 基本</button>
+      <button class="lbtn" onclick="setLvl('3',this)">★★★ 実用</button>
+      <button class="lbtn" onclick="setLvl('4',this)">★★★★ 上級</button>
+    </div>
+    <div class="stats-bar">
+      <span class="scount" id="scount">—件</span>
+      <div class="prog-wrap">
+        <span style="font-size:.73rem;color:var(--text3)">習得：</span>
+        <div class="prog-bar"><div class="prog-fill" id="prog-fill" style="width:0%"></div></div>
+        <span class="prog-pct" id="prog-pct">0%</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<div class="cats-wrap">
+  <div class="cats" id="cats-row"></div>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+  <div id="list-view" class="list-view"></div>
+  <div id="grid-view" class="grid-view" style="display:none"></div>
+  <div id="flash-view" class="flash-view" style="display:none">
+    <div class="flash-progress">
+      <div class="flash-prog-bar"><div class="flash-prog-fill" id="fp-fill" style="width:0%"></div></div>
+      <div class="flash-info"><span id="fp-info">—</span><span id="fp-learned">—</span></div>
+    </div>
+    <div class="card-scene" onclick="flipCard()">
+      <div class="card-3d" id="flash-card">
+        <div class="card-face">
+          <div class="cf-cat" id="fc-cat"></div>
+          <div class="cf-th" id="fc-th"></div>
+          <div class="cf-rom" id="fc-rom"></div>
+          <div class="cf-hint">タップして意味を確認 ▸</div>
+        </div>
+        <div class="card-back">
+          <div class="cb-kana" id="fc-kana"></div>
+          <div class="cb-mn" id="fc-mn"></div>
+          <div class="cb-ex">
+            <span class="exth" id="fc-exth"></span>
+            <span class="exk" id="fc-exk"></span>
+            <span class="exj" id="fc-exj"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="flash-btns">
+      <button class="fbtn fbtn-skip" onclick="flashNext(false)">⏭ スキップ</button>
+      <button class="fbtn fbtn-learn" onclick="flashNext(true)">✅ 覚えた！</button>
+    </div>
+    <div class="flash-nav">
+      <button class="fnbtn" onclick="resetFlash()">🔄 最初から</button>
+      <button class="fnbtn" onclick="shuffleFlash()">🔀 シャッフル</button>
+    </div>
+  </div>
+  <div id="empty-msg" class="empty" style="display:none"><div class="empty-icon">🔍</div><div>検索結果がありません</div></div>
+</div>
+
+<script>
+// ══════════════════════════════════════════════
+// WORD DATA  (th / rom / k / jp / ex_th / ex_k / ex_jp / cat / lvl)
+// ══════════════════════════════════════════════
+const CATS={
+  greet:'👋 挨拶・基本',num:'🔢 数字・量',time:'⏰ 時間・日付',pron:'👤 代名詞・指示詞',
+  q:'❓ 疑問詞・接続詞',food:'🍜 食べ物',drink:'🥤 飲み物',rest:'🍽 レストラン',
+  trans:'🚌 交通・移動',shop:'🛍 買い物',body:'💊 体・健康',fam:'👨‍👩‍👧 家族・人',
+  place:'📍 場所・施設',adj:'😊 形容詞・感情',verb:'🏃 動詞（基本）',verb2:'✍️ 動詞（応用）',
+  nature:'🌿 自然・天気',daily:'🏠 日常生活',work:'💼 仕事・社会',emer:'🚨 緊急・重要'
+};
+
+const W=[
+// ── 挨拶・基本（greet）──────────────────
+{id:1,th:'สวัสดี',rom:'sa-wàt-dii',k:'サワッディー',jp:'こんにちは / さようなら',ex_th:'สวัสดีครับ',ex_k:'サワッディー クラップ',ex_j:'こんにちは（男性）',cat:'greet',lvl:1},
+{id:2,th:'ครับ',rom:'kháp',k:'クラップ',jp:'〜です（男性の丁寧語尾）',ex_th:'ขอบคุณครับ',ex_k:'コープクン クラップ',ex_j:'ありがとうございます（男性）',cat:'greet',lvl:1},
+{id:3,th:'ค่ะ / คะ',rom:'khâ / khá',k:'カー / カ',jp:'〜です（女性の丁寧語尾）',ex_th:'สวัสดีค่ะ',ex_k:'サワッディー カー',ex_j:'こんにちは（女性）',cat:'greet',lvl:1},
+{id:4,th:'ขอบคุณ',rom:'khòop-khun',k:'コープクン',jp:'ありがとう',ex_th:'ขอบคุณมากครับ',ex_k:'コープクン マーク クラップ',ex_j:'どうもありがとうございます',cat:'greet',lvl:1},
+{id:5,th:'ขอโทษ',rom:'khǒo-thôot',k:'コートート',jp:'すみません / ごめんなさい',ex_th:'ขอโทษนะครับ',ex_k:'コートート ナ クラップ',ex_j:'すみません（軽い謝罪）',cat:'greet',lvl:1},
+{id:6,th:'ได้',rom:'dâai',k:'ダイ',jp:'できる / 〜した / OK',ex_th:'ได้เลยครับ',ex_k:'ダイ ルーイ クラップ',ex_j:'もちろんです！',cat:'greet',lvl:1},
+{id:7,th:'ไม่ได้',rom:'mâi-dâai',k:'マイダイ',jp:'できない / だめ',ex_th:'ไม่ได้ค่ะ',ex_k:'マイダイ カー',ex_j:'できません',cat:'greet',lvl:1},
+{id:8,th:'ใช่',rom:'châi',k:'チャイ',jp:'そうです / はい（確認）',ex_th:'ใช่แล้วครับ',ex_k:'チャイ レーオ クラップ',ex_j:'その通りです',cat:'greet',lvl:1},
+{id:9,th:'ไม่ใช่',rom:'mâi-châi',k:'マイチャイ',jp:'違います / いいえ',ex_th:'ไม่ใช่ครับ',ex_k:'マイチャイ クラップ',ex_j:'違います',cat:'greet',lvl:1},
+{id:10,th:'ไม่',rom:'mâi',k:'マイ',jp:'〜ない（否定）',ex_th:'ผมไม่เข้าใจ',ex_k:'ポム マイ カオジャイ',ex_j:'私は理解できません',cat:'greet',lvl:1},
+{id:11,th:'เข้าใจ',rom:'khâo-jai',k:'カオジャイ',jp:'理解する / わかる',ex_th:'เข้าใจแล้วค่ะ',ex_k:'カオジャイ レーオ カー',ex_j:'わかりました',cat:'greet',lvl:1},
+{id:12,th:'ไม่เข้าใจ',rom:'mâi-khâo-jai',k:'マイカオジャイ',jp:'わからない',ex_th:'ไม่เข้าใจครับ',ex_k:'マイカオジャイ クラップ',ex_j:'わかりません',cat:'greet',lvl:1},
+{id:13,th:'พูดช้าๆ',rom:'phûut cháa-cháa',k:'プート チャーチャー',jp:'ゆっくり話して',ex_th:'กรุณาพูดช้าๆค่ะ',ex_k:'カルナー プート チャーチャー カー',ex_j:'ゆっくり話してください',cat:'greet',lvl:1},
+{id:14,th:'อีกครั้ง',rom:'ìik-khráng',k:'イーク クラン',jp:'もう一度',ex_th:'พูดอีกครั้งได้ไหมครับ',ex_k:'プート イーク クラン ダイ マイ クラップ',ex_j:'もう一度言ってもらえますか',cat:'greet',lvl:1},
+{id:15,th:'สบายดี',rom:'sa-baai-dii',k:'サバーイディー',jp:'元気です（お元気ですか）',ex_th:'สบายดีไหม',ex_k:'サバーイディー マイ',ex_j:'お元気ですか？',cat:'greet',lvl:1},
+{id:16,th:'ยินดีที่ได้รู้จัก',rom:'yin-dii thîi dâai rúu-jàk',k:'インディー ティー ダイ ルージャック',jp:'はじめまして',ex_th:'ยินดีที่ได้รู้จักครับ',ex_k:'インディー ティー ダイ ルージャック クラップ',ex_j:'はじめまして',cat:'greet',lvl:2},
+{id:17,th:'แล้วพบกัน',rom:'léeo phóp-kan',k:'レーオ ポップガン',jp:'またね / さようなら',ex_th:'แล้วพบกันใหม่นะ',ex_k:'レーオ ポップガン マイ ナ',ex_j:'またね',cat:'greet',lvl:1},
+{id:18,th:'โชคดี',rom:'chôok-dii',k:'チョークディー',jp:'幸運を！ / 頑張って',ex_th:'โชคดีนะครับ',ex_k:'チョークディー ナ クラップ',ex_j:'頑張ってください',cat:'greet',lvl:1},
+{id:19,th:'ขอบใจ',rom:'khòop-jai',k:'コープジャイ',jp:'ありがとう（カジュアル）',ex_th:'ขอบใจมากเลย',ex_k:'コープジャイ マーク ルーイ',ex_j:'本当にありがとう（友達に）',cat:'greet',lvl:2},
+{id:20,th:'ไม่เป็นไร',rom:'mâi-pen-rai',k:'マイペンライ',jp:'大丈夫 / どういたしまして / 気にしないで',ex_th:'ไม่เป็นไรนะคะ',ex_k:'マイペンライ ナ カー',ex_j:'大丈夫ですよ',cat:'greet',lvl:1},
+{id:21,th:'ขอ',rom:'khǒo',k:'コー',jp:'〜をください / 〜してもいいですか',ex_th:'ขอน้ำหน่อยครับ',ex_k:'コー ナム ノイ クラップ',ex_j:'水をください',cat:'greet',lvl:1},
+{id:22,th:'ช่วย',rom:'chûuai',k:'チュアイ',jp:'助ける / 手伝う',ex_th:'ช่วยด้วยครับ',ex_k:'チュアイ ドゥアイ クラップ',ex_j:'助けてください！',cat:'greet',lvl:1},
+{id:23,th:'กรุณา',rom:'ka-ru-naa',k:'カルナー',jp:'〜してください（丁寧）',ex_th:'กรุณารอสักครู่',ex_k:'カルナー ロー サック クルー',ex_j:'少々お待ちください',cat:'greet',lvl:2},
+{id:24,th:'ได้โปรด',rom:'dâai-pròot',k:'ダイプロート',jp:'どうぞ / お願いします',ex_th:'ได้โปรดช่วยด้วยครับ',ex_k:'ダイプロート チュアイ ドゥアイ クラップ',ex_j:'どうか助けてください',cat:'greet',lvl:2},
+{id:25,th:'ยินดี',rom:'yin-dii',k:'インディー',jp:'喜んで / 嬉しい',ex_th:'ยินดีครับ',ex_k:'インディー クラップ',ex_j:'喜んで（快諾）',cat:'greet',lvl:2},
+
+// ── 数字・量（num）──────────────────────
+{id:26,th:'หนึ่ง',rom:'nùeng',k:'ヌン',jp:'1',ex_th:'ขอหนึ่งอันครับ',ex_k:'コー ヌン アン クラップ',ex_j:'1つください',cat:'num',lvl:1},
+{id:27,th:'สอง',rom:'sǒong',k:'ソーン',jp:'2',ex_th:'สองคนค่ะ',ex_k:'ソーン コン カー',ex_j:'2人です',cat:'num',lvl:1},
+{id:28,th:'สาม',rom:'sǎam',k:'サーム',jp:'3',ex_th:'สามวันค่ะ',ex_k:'サーム ワン カー',ex_j:'3日です',cat:'num',lvl:1},
+{id:29,th:'สี่',rom:'sìi',k:'スィー',jp:'4',ex_th:'ห้องสี่ครับ',ex_k:'ホン スィー クラップ',ex_j:'4号室です',cat:'num',lvl:1},
+{id:30,th:'ห้า',rom:'hâa',k:'ハー',jp:'5',ex_th:'ห้าบาทครับ',ex_k:'ハー バート クラップ',ex_j:'5バーツです',cat:'num',lvl:1},
+{id:31,th:'หก',rom:'hòk',k:'ホック',jp:'6',ex_th:'หกโมงครับ',ex_k:'ホック モーン クラップ',ex_j:'6時です',cat:'num',lvl:1},
+{id:32,th:'เจ็ด',rom:'jèt',k:'ジェット',jp:'7',ex_th:'เจ็ดคืนครับ',ex_k:'ジェット クーン クラップ',ex_j:'7泊です',cat:'num',lvl:1},
+{id:33,th:'แปด',rom:'pàet',k:'ペート',jp:'8',ex_th:'แปดคนค่ะ',ex_k:'ペート コン カー',ex_j:'8人です',cat:'num',lvl:1},
+{id:34,th:'เก้า',rom:'gâo',k:'ガオ',jp:'9',ex_th:'เก้าโมงครับ',ex_k:'ガオ モーン クラップ',ex_j:'9時です',cat:'num',lvl:1},
+{id:35,th:'สิบ',rom:'sìp',k:'スィップ',jp:'10',ex_th:'สิบบาทครับ',ex_k:'スィップ バート クラップ',ex_j:'10バーツです',cat:'num',lvl:1},
+{id:36,th:'ยี่สิบ',rom:'yîi-sìp',k:'イー スィップ',jp:'20',ex_th:'ยี่สิบบาทค่ะ',ex_k:'イースィップ バート カー',ex_j:'20バーツです',cat:'num',lvl:1},
+{id:37,th:'ร้อย',rom:'róoi',k:'ロイ',jp:'100',ex_th:'ห้าร้อยบาทครับ',ex_k:'ハー ロイ バート クラップ',ex_j:'500バーツです',cat:'num',lvl:1},
+{id:38,th:'พัน',rom:'phan',k:'パン',jp:'1000',ex_th:'หนึ่งพันบาทค่ะ',ex_k:'ヌン パン バート カー',ex_j:'1000バーツです',cat:'num',lvl:1},
+{id:39,th:'หมื่น',rom:'mùen',k:'ムーン',jp:'10,000',ex_th:'หมื่นบาทครับ',ex_k:'ムーン バート クラップ',ex_j:'1万バーツです',cat:'num',lvl:2},
+{id:40,th:'บาท',rom:'bàat',k:'バート',jp:'バーツ（タイの通貨）',ex_th:'ราคาเท่าไหร่ครับ',ex_k:'ラーカー タオライ クラップ',ex_j:'値段はいくらですか？',cat:'num',lvl:1},
+{id:41,th:'สตางค์',rom:'sa-taang',k:'サターン',jp:'サタン（1/100バーツ）',ex_th:'ห้าสิบสตางค์ครับ',ex_k:'ハー スィップ サターン クラップ',ex_j:'50サタンです',cat:'num',lvl:3},
+{id:42,th:'หลาย',rom:'lǎai',k:'ライ',jp:'たくさん / 多くの',ex_th:'หลายอย่างค่ะ',ex_k:'ライ ヤーン カー',ex_j:'いろいろあります',cat:'num',lvl:2},
+{id:43,th:'นิดหน่อย',rom:'nít-nòi',k:'ニット ノイ',jp:'少し',ex_th:'ขอนิดหน่อยครับ',ex_k:'コー ニット ノイ クラップ',ex_j:'少しください',cat:'num',lvl:2},
+{id:44,th:'ครึ่ง',rom:'khrûeng',k:'クルン',jp:'半分',ex_th:'ครึ่งกิโลค่ะ',ex_k:'クルン ギロー カー',ex_j:'半キロください',cat:'num',lvl:2},
+{id:45,th:'ทั้งหมด',rom:'tháng-mòt',k:'タン モット',jp:'全部 / 合計',ex_th:'ทั้งหมดเท่าไหร่ครับ',ex_k:'タン モット タオライ クラップ',ex_j:'全部でいくらですか？',cat:'num',lvl:1},
+{id:46,th:'เท่าไหร่',rom:'thâo-rài',k:'タオライ',jp:'いくら / どのくらい',ex_th:'ราคาเท่าไหร่ค่ะ',ex_k:'ラーカー タオライ カー',ex_j:'値段はいくらですか？',cat:'num',lvl:1},
+
+// ── 時間・日付（time）────────────────────
+{id:47,th:'วัน',rom:'wan',k:'ワン',jp:'日 / 一日',ex_th:'วันนี้อากาศดีจัง',ex_k:'ワン ニー アーカート ディー チャン',ex_j:'今日は天気がいいですね',cat:'time',lvl:1},
+{id:48,th:'วันนี้',rom:'wan-níi',k:'ワン ニー',jp:'今日',ex_th:'วันนี้ว่างไหมครับ',ex_k:'ワン ニー ワーン マイ クラップ',ex_j:'今日は暇ですか？',cat:'time',lvl:1},
+{id:49,th:'พรุ่งนี้',rom:'phrûng-níi',k:'プルン ニー',jp:'明日',ex_th:'พรุ่งนี้เจอกันนะ',ex_k:'プルン ニー ジャー ガン ナ',ex_j:'明日会いましょう',cat:'time',lvl:1},
+{id:50,th:'เมื่อวาน',rom:'mûea-waan',k:'ムア ワーン',jp:'昨日',ex_th:'เมื่อวานไปที่ไหนมา',ex_k:'ムア ワーン パイ ティー ナイ マー',ex_j:'昨日どこへ行きましたか？',cat:'time',lvl:1},
+{id:51,th:'ตอนนี้',rom:'toon-níi',k:'トーン ニー',jp:'今 / 現在',ex_th:'ตอนนี้กี่โมงครับ',ex_k:'トーン ニー ギー モーン クラップ',ex_j:'今何時ですか？',cat:'time',lvl:1},
+{id:52,th:'เช้า',rom:'cháo',k:'チャオ',jp:'朝 / 午前',ex_th:'อรุณสวัสดิ์ค่ะ',ex_k:'アルン サワット カー',ex_j:'おはようございます',cat:'time',lvl:1},
+{id:53,th:'เที่ยง',rom:'thîiang',k:'ティアン',jp:'正午 / お昼',ex_th:'กินข้าวเที่ยงยังครับ',ex_k:'ギン カーオ ティアン ヤン クラップ',ex_j:'昼食はまだですか？',cat:'time',lvl:1},
+{id:54,th:'เย็น',rom:'yen',k:'イェン',jp:'夕方 / 夕方の（涼しい）',ex_th:'ตอนเย็นกินข้าวด้วยกันไหม',ex_k:'トーン イェン ギン カーオ ドゥアイガン マイ',ex_j:'夕方一緒に食事しませんか？',cat:'time',lvl:1},
+{id:55,th:'คืน',rom:'khuuen',k:'クーン',jp:'夜 / 1泊',ex_th:'คืนนี้อยู่ที่นี่นะ',ex_k:'クーン ニー ユー ティー ニー ナ',ex_j:'今晩ここに泊まります',cat:'time',lvl:1},
+{id:56,th:'กี่โมง',rom:'gìi-moong',k:'ギーモーン',jp:'何時（疑問）',ex_th:'เปิดกี่โมงครับ',ex_k:'プート ギーモーン クラップ',ex_j:'何時に開きますか？',cat:'time',lvl:1},
+{id:57,th:'นาที',rom:'naa-thii',k:'ナーティー',jp:'分',ex_th:'รออีกสิบนาทีนะครับ',ex_k:'ロー イーク スィップ ナーティー ナ クラップ',ex_j:'あと10分待ってください',cat:'time',lvl:1},
+{id:58,th:'ชั่วโมง',rom:'chûa-moong',k:'チュアモーン',jp:'時間（1時間）',ex_th:'ใช้เวลาชั่วโมงครึ่งค่ะ',ex_k:'チャイ ウェーラー チュアモーン クルン カー',ex_j:'1時間半かかります',cat:'time',lvl:1},
+{id:59,th:'สัปดาห์',rom:'sàp-daa',k:'サップダー',jp:'週',ex_th:'อาทิตย์หน้าเจอกันนะ',ex_k:'アーティット ナー ジャー ガン ナ',ex_j:'来週会いましょう',cat:'time',lvl:2},
+{id:60,th:'เดือน',rom:'duean',k:'ドゥアン',jp:'月 / 1ヶ月',ex_th:'เดือนหน้ามาเที่ยวไทยนะ',ex_k:'ドゥアン ナー マー ティアオ タイ ナ',ex_j:'来月タイに遊びに来てね',cat:'time',lvl:2},
+{id:61,th:'ปี',rom:'bpii',k:'ビー',jp:'年',ex_th:'ปีนี้ครบรอบสิบปีแล้ว',ex_k:'ビー ニー クロップ ロープ スィップ ビー レーオ',ex_j:'今年でちょうど10周年です',cat:'time',lvl:2},
+{id:62,th:'เร็วๆ นี้',rom:'reo-reo-níi',k:'レオレオ ニー',jp:'もうすぐ / 近々',ex_th:'เร็วๆนี้จะไปไทยครับ',ex_k:'レオレオ ニー チャ パイ タイ クラップ',ex_j:'もうすぐタイに行きます',cat:'time',lvl:2},
+{id:63,th:'เร็ว',rom:'reo',k:'レオ',jp:'早い / 速い',ex_th:'เร็วมากครับ',ex_k:'レオ マーク クラップ',ex_j:'とても速いです',cat:'time',lvl:2},
+{id:64,th:'ช้า',rom:'cháa',k:'チャー',jp:'遅い / ゆっくり',ex_th:'ช้าหน่อยได้ไหมครับ',ex_k:'チャー ノイ ダイ マイ クラップ',ex_j:'もう少し遅くできますか？',cat:'time',lvl:2},
+
+// ── 代名詞・指示詞（pron）─────────────────
+{id:65,th:'ผม',rom:'phǒm',k:'ポム',jp:'私（男性）',ex_th:'ผมชื่อทาโระครับ',ex_k:'ポム チュー タロー クラップ',ex_j:'私の名前は太郎です（男性）',cat:'pron',lvl:1},
+{id:66,th:'ฉัน / ดิฉัน',rom:'chǎn / di-chǎn',k:'チャン / ディチャン',jp:'私（女性）',ex_th:'ฉันชื่อฮานาค่ะ',ex_k:'チャン チュー ハナ カー',ex_j:'私の名前はハナです（女性）',cat:'pron',lvl:1},
+{id:67,th:'คุณ',rom:'khun',k:'クン',jp:'あなた / 〜さん（敬称）',ex_th:'คุณชื่ออะไรครับ',ex_k:'クン チュー アライ クラップ',ex_j:'あなたのお名前は？',cat:'pron',lvl:1},
+{id:68,th:'เขา',rom:'kháo',k:'カオ',jp:'彼 / 彼女 / 山',ex_th:'เขาเป็นคนไทยครับ',ex_k:'カオ ペン コン タイ クラップ',ex_j:'彼/彼女はタイ人です',cat:'pron',lvl:1},
+{id:69,th:'เรา',rom:'rao',k:'ラオ',jp:'私たち / 私（カジュアル）',ex_th:'เราไปด้วยกันนะ',ex_k:'ラオ パイ ドゥアイガン ナ',ex_j:'一緒に行きましょう',cat:'pron',lvl:1},
+{id:70,th:'พวกเขา',rom:'phûak-kháo',k:'プワック カオ',jp:'彼ら / 彼女ら',ex_th:'พวกเขามาจากญี่ปุ่นครับ',ex_k:'プワック カオ マー ジャーク イープン クラップ',ex_j:'彼らは日本から来ました',cat:'pron',lvl:2},
+{id:71,th:'นี่ / นี้',rom:'nîi / níi',k:'ニー',jp:'これ / ここ（近くを指す）',ex_th:'นี่คืออะไรครับ',ex_k:'ニー クー アライ クラップ',ex_j:'これは何ですか？',cat:'pron',lvl:1},
+{id:72,th:'นั่น / นั้น',rom:'nân / nán',k:'ナン',jp:'それ / そこ',ex_th:'นั่นสวยมากเลยค่ะ',ex_k:'ナン スワイ マーク ルーイ カー',ex_j:'それはとても綺麗ですね',cat:'pron',lvl:1},
+{id:73,th:'โน่น / โน้น',rom:'nôon / nóon',k:'ノーン',jp:'あれ / あそこ',ex_th:'โน่นคืออะไรครับ',ex_k:'ノーン クー アライ クラップ',ex_j:'あれは何ですか？',cat:'pron',lvl:2},
+{id:74,th:'ที่นี่',rom:'thîi-nîi',k:'ティー ニー',jp:'ここ / ここで',ex_th:'ที่นี่ขายอะไรครับ',ex_k:'ティー ニー カーイ アライ クラップ',ex_j:'ここでは何を売っていますか？',cat:'pron',lvl:1},
+{id:75,th:'ที่นั่น',rom:'thîi-nân',k:'ティー ナン',jp:'そこ / そこで',ex_th:'ที่นั่นดีมากครับ',ex_k:'ティー ナン ディー マーク クラップ',ex_j:'そこはとても良いです',cat:'pron',lvl:1},
+{id:76,th:'ที่ไหน',rom:'thîi-nǎi',k:'ティー ナイ',jp:'どこ（疑問）',ex_th:'ห้องน้ำอยู่ที่ไหนครับ',ex_k:'ホン ナーム ユー ティーナイ クラップ',ex_j:'トイレはどこですか？',cat:'pron',lvl:1},
+{id:77,th:'ของ',rom:'khǒong',k:'コーン',jp:'〜の（所有格）/ もの',ex_th:'นี่ของผมครับ',ex_k:'ニー コーン ポム クラップ',ex_j:'これは私のものです',cat:'pron',lvl:1},
+{id:78,th:'คน',rom:'khon',k:'コン',jp:'人 / 〜人（人数）',ex_th:'สองคนครับ',ex_k:'ソーン コン クラップ',ex_j:'2人です',cat:'pron',lvl:1},
+
+// ── 疑問詞・接続詞（q）───────────────────
+{id:79,th:'อะไร',rom:'a-rai',k:'アライ',jp:'何（疑問）',ex_th:'อันนี้คืออะไรครับ',ex_k:'アン ニー クー アライ クラップ',ex_j:'これは何ですか？',cat:'q',lvl:1},
+{id:80,th:'ใคร',rom:'khrai',k:'クライ',jp:'誰（疑問）',ex_th:'คุณคือใครครับ',ex_k:'クン クー クライ クラップ',ex_j:'あなたは誰ですか？',cat:'q',lvl:1},
+{id:81,th:'ทำไม',rom:'tham-mai',k:'タムマイ',jp:'なぜ / どうして',ex_th:'ทำไมถึงมาไทยครับ',ex_k:'タムマイ トゥン マー タイ クラップ',ex_j:'なぜタイに来たのですか？',cat:'q',lvl:1},
+{id:82,th:'อย่างไร / ยังไง',rom:'yàang-rai / yang-ngai',k:'ヤーン ライ / ヤン ナイ',jp:'どのように / どうやって',ex_th:'ไปยังไงครับ',ex_k:'パイ ヤン ナイ クラップ',ex_j:'どうやって行くのですか？',cat:'q',lvl:1},
+{id:83,th:'เมื่อไหร่',rom:'mûea-rài',k:'ムア ライ',jp:'いつ（疑問）',ex_th:'เมื่อไหร่จะถึงครับ',ex_k:'ムア ライ チャ トゥン クラップ',ex_j:'いつ着きますか？',cat:'q',lvl:1},
+{id:84,th:'ไหม',rom:'mǎi',k:'マイ（↑）',jp:'〜ですか？（疑問助詞）',ex_th:'อร่อยไหมครับ',ex_k:'アロイ マイ クラップ',ex_j:'おいしいですか？',cat:'q',lvl:1},
+{id:85,th:'แล้ว',rom:'léeo',k:'レーオ',jp:'もう / すでに / そして',ex_th:'กินข้าวแล้วหรือยังครับ',ex_k:'ギン カーオ レーオ ルー ヤン クラップ',ex_j:'もう食べましたか？',cat:'q',lvl:1},
+{id:86,th:'และ',rom:'lae',k:'レ',jp:'そして / と',ex_th:'ผัดไทยและต้มยำกุ้งครับ',ex_k:'パッタイ レ トムヤムグン クラップ',ex_j:'パッタイとトムヤムクンです',cat:'q',lvl:1},
+{id:87,th:'หรือ',rom:'rǔu',k:'ルー',jp:'または / それとも',ex_th:'ไก่หรือหมูครับ',ex_k:'ガイ ルー ムー クラップ',ex_j:'鶏か豚ですか？',cat:'q',lvl:1},
+{id:88,th:'แต่',rom:'tàe',k:'テー',jp:'でも / しかし',ex_th:'อร่อยแต่เผ็ดมากครับ',ex_k:'アロイ テー ペット マーク クラップ',ex_j:'美味しいけどとても辛い',cat:'q',lvl:1},
+{id:89,th:'เพราะ',rom:'phró',k:'プロー',jp:'なぜなら / だから',ex_th:'ไม่ไปเพราะฝนตกครับ',ex_k:'マイ パイ プロー フォン トック クラップ',ex_j:'雨が降っているから行きません',cat:'q',lvl:2},
+{id:90,th:'ถ้า',rom:'thâa',k:'ター',jp:'もし',ex_th:'ถ้ามีปัญหาโทรมาเลยนะ',ex_k:'ター ミー パンハー トー マー ルーイ ナ',ex_j:'問題があれば電話してね',cat:'q',lvl:2},
+{id:91,th:'ก็',rom:'gôo',k:'ゴー',jp:'〜も / じゃあ / そうすると',ex_th:'ก็ดีสิครับ',ex_k:'ゴー ディー スィ クラップ',ex_j:'それはいいですね',cat:'q',lvl:2},
+{id:92,th:'มาก',rom:'mâak',k:'マーク',jp:'とても / 多い',ex_th:'ขอบคุณมากครับ',ex_k:'コープクン マーク クラップ',ex_j:'本当にありがとう',cat:'q',lvl:1},
+{id:93,th:'นิดหน่อย',rom:'nít-nòi',k:'ニット ノイ',jp:'少し / ちょっと',ex_th:'รอนิดหน่อยนะครับ',ex_k:'ロー ニット ノイ ナ クラップ',ex_j:'少し待ってください',cat:'q',lvl:1},
+{id:94,th:'เดี๋ยว',rom:'dǐao',k:'ディアオ',jp:'すぐ / もうすぐ / 後で',ex_th:'เดี๋ยวมาครับ',ex_k:'ディアオ マー クラップ',ex_j:'すぐ来ます',cat:'q',lvl:1},
+
+// ── 食べ物（food）──────────────────────
+{id:95,th:'ข้าว',rom:'khâao',k:'カーオ',jp:'ご飯 / 米',ex_th:'ขอข้าวเพิ่มครับ',ex_k:'コー カーオ プーム クラップ',ex_j:'ご飯のおかわりをください',cat:'food',lvl:1},
+{id:96,th:'ผัดไทย',rom:'phàt-thai',k:'パッタイ',jp:'パッタイ（タイ焼きそば）',ex_th:'ผัดไทยหนึ่งจานครับ',ex_k:'パッタイ ヌン ジャーン クラップ',ex_j:'パッタイを1皿ください',cat:'food',lvl:1},
+{id:97,th:'ต้มยำกุ้ง',rom:'tôm-yam-gûng',k:'トムヤムグン',jp:'トムヤムクン（辛いスープ）',ex_th:'ต้มยำกุ้งร้อนๆครับ',ex_k:'トムヤムグン ローン ローン クラップ',ex_j:'熱いトムヤムクンをください',cat:'food',lvl:1},
+{id:98,th:'ส้มตำ',rom:'sôm-tam',k:'ソムタム',jp:'ソムタム（青パパイヤサラダ）',ex_th:'ส้มตำไทยหนึ่งจานครับ',ex_k:'ソムタム タイ ヌン ジャーン クラップ',ex_j:'ソムタムタイを1皿ください',cat:'food',lvl:1},
+{id:99,th:'แกงเขียวหวาน',rom:'kaeng-khǐao-wǎan',k:'ゲーン キアオワーン',jp:'グリーンカレー',ex_th:'แกงเขียวหวานไม่เผ็ดได้ไหมครับ',ex_k:'ゲーン キアオワーン マイ ペット ダイ マイ クラップ',ex_j:'グリーンカレーを辛くなしにできますか？',cat:'food',lvl:1},
+{id:100,th:'ข้าวผัด',rom:'khâao-phàt',k:'カーオ パット',jp:'チャーハン',ex_th:'ข้าวผัดหมูหนึ่งจานครับ',ex_k:'カーオパット ムー ヌン ジャーン クラップ',ex_j:'豚チャーハンを1皿ください',cat:'food',lvl:1},
+{id:101,th:'ก๋วยเตี๋ยว',rom:'gǔai-tǐao',k:'グアイティアオ',jp:'麺（ライスヌードル）',ex_th:'ก๋วยเตี๋ยวเส้นใหญ่ครับ',ex_k:'グアイティアオ セン ヤイ クラップ',ex_j:'幅広麺をください',cat:'food',lvl:1},
+{id:102,th:'หมู',rom:'mǔu',k:'ムー',jp:'豚肉',ex_th:'ขอหมูไม่เอาเครื่องในครับ',ex_k:'コー ムー マイ アオ クルアン ナイ クラップ',ex_j:'豚肉でモツ抜きでお願いします',cat:'food',lvl:1},
+{id:103,th:'ไก่',rom:'gài',k:'ガイ',jp:'鶏肉 / 鶏',ex_th:'ไก่ย่างหนึ่งตัวครับ',ex_k:'ガイ ヤーン ヌン トゥア クラップ',ex_j:'焼き鶏1羽ください',cat:'food',lvl:1},
+{id:104,th:'เนื้อ',rom:'nûea',k:'ヌア',jp:'牛肉 / 肉',ex_th:'ผมไม่กินเนื้อวัวครับ',ex_k:'ポム マイ ギン ヌア ウア クラップ',ex_j:'私は牛肉を食べません',cat:'food',lvl:1},
+{id:105,th:'กุ้ง',rom:'gûng',k:'グン',jp:'エビ',ex_th:'กุ้งสดมากครับ',ex_k:'グン ソット マーク クラップ',ex_j:'エビがとても新鮮です',cat:'food',lvl:1},
+{id:106,th:'ปลา',rom:'bplaa',k:'プラー',jp:'魚',ex_th:'ปลาทอดกระเทียมครับ',ex_k:'プラー トート グラティアム クラップ',ex_j:'ニンニク揚げ魚ください',cat:'food',lvl:1},
+{id:107,th:'ผัก',rom:'phàk',k:'パック',jp:'野菜',ex_th:'ขอผักเพิ่มด้วยนะครับ',ex_k:'コー パック プーム ドゥアイ ナ クラップ',ex_j:'野菜も追加でください',cat:'food',lvl:1},
+{id:108,th:'ไข่',rom:'khài',k:'カイ',jp:'卵',ex_th:'ใส่ไข่ด้วยนะครับ',ex_k:'サイ カイ ドゥアイ ナ クラップ',ex_j:'卵も入れてください',cat:'food',lvl:1},
+{id:109,th:'เผ็ด',rom:'phèt',k:'ペット',jp:'辛い',ex_th:'เผ็ดน้อยได้ไหมครับ',ex_k:'ペット ノイ ダイ マイ クラップ',ex_j:'辛さ控えめにできますか？',cat:'food',lvl:1},
+{id:110,th:'ไม่เผ็ด',rom:'mâi-phèt',k:'マイペット',jp:'辛くない',ex_th:'ขอไม่เผ็ดครับ',ex_k:'コー マイ ペット クラップ',ex_j:'辛くしないでください',cat:'food',lvl:1},
+{id:111,th:'อร่อย',rom:'a-ròi',k:'アロイ',jp:'美味しい',ex_th:'อร่อยมากครับ',ex_k:'アロイ マーク クラップ',ex_j:'とても美味しいです！',cat:'food',lvl:1},
+{id:112,th:'หวาน',rom:'wǎan',k:'ワーン',jp:'甘い',ex_th:'หวานมากครับ',ex_k:'ワーン マーク クラップ',ex_j:'とても甘いです',cat:'food',lvl:1},
+{id:113,th:'เค็ม',rom:'khem',k:'ケム',jp:'塩辛い',ex_th:'เค็มเกินไปครับ',ex_k:'ケム グーン パイ クラップ',ex_j:'塩辛すぎます',cat:'food',lvl:1},
+{id:114,th:'เปรี้ยว',rom:'bprîao',k:'プリアオ',jp:'酸っぱい',ex_th:'เปรี้ยวนิดหน่อยครับ',ex_k:'プリアオ ニット ノイ クラップ',ex_j:'少し酸っぱいです',cat:'food',lvl:2},
+{id:115,th:'มัน',rom:'man',k:'マン',jp:'油っこい / 脂っこい',ex_th:'มันนิดหน่อยครับ',ex_k:'マン ニット ノイ クラップ',ex_j:'少し油っこいです',cat:'food',lvl:2},
+{id:116,th:'ผลไม้',rom:'phǒn-la-mái',k:'ポンラマイ',jp:'果物',ex_th:'ผลไม้ไทยอร่อยมากครับ',ex_k:'ポンラマイ タイ アロイ マーク クラップ',ex_j:'タイの果物はとても美味しい',cat:'food',lvl:1},
+{id:117,th:'มะม่วง',rom:'ma-mûang',k:'マムアン',jp:'マンゴー',ex_th:'ข้าวเหนียวมะม่วงอร่อยมากครับ',ex_k:'カーオ ニアオ マムアン アロイ マーク クラップ',ex_j:'マンゴーもち米がとても美味しい',cat:'food',lvl:1},
+{id:118,th:'ทุเรียน',rom:'thu-rian',k:'トゥーリアン',jp:'ドリアン',ex_th:'ทุเรียนหอมมากครับ',ex_k:'トゥーリアン ホーム マーク クラップ',ex_j:'ドリアンはとても香りが強い',cat:'food',lvl:1},
+{id:119,th:'ส้ม',rom:'sôm',k:'ソム',jp:'オレンジ / みかん',ex_th:'ส้มหวานมากครับ',ex_k:'ソム ワーン マーク クラップ',ex_j:'オレンジが甘いです',cat:'food',lvl:1},
+{id:120,th:'กล้วย',rom:'glûai',k:'グルアイ',jp:'バナナ',ex_th:'กล้วยหอมครับ',ex_k:'グルアイ ホーム クラップ',ex_j:'バナナが甘い香りがします',cat:'food',lvl:1},
+
+// ── 飲み物（drink）────────────────────────
+{id:121,th:'น้ำ',rom:'náam',k:'ナーム',jp:'水 / 液体',ex_th:'ขอน้ำเปล่าครับ',ex_k:'コー ナーム プラオ クラップ',ex_j:'水をください',cat:'drink',lvl:1},
+{id:122,th:'น้ำเปล่า',rom:'náam-bplào',k:'ナーム プラオ',jp:'ミネラルウォーター / 水',ex_th:'น้ำเปล่าขวดละเท่าไหร่ครับ',ex_k:'ナーム プラオ クワット ラ タオライ クラップ',ex_j:'水1本いくらですか？',cat:'drink',lvl:1},
+{id:123,th:'น้ำแข็ง',rom:'náam-kheng',k:'ナーム ケン',jp:'氷',ex_th:'ใส่น้ำแข็งด้วยครับ',ex_k:'サイ ナーム ケン ドゥアイ クラップ',ex_j:'氷も入れてください',cat:'drink',lvl:1},
+{id:124,th:'ชา',rom:'chaa',k:'チャー',jp:'お茶',ex_th:'ชาไทยหนึ่งแก้วครับ',ex_k:'チャー タイ ヌン ゲーオ クラップ',ex_j:'タイティーを1杯ください',cat:'drink',lvl:1},
+{id:125,th:'กาแฟ',rom:'gaa-fae',k:'ガーフェー',jp:'コーヒー',ex_th:'กาแฟร้อนหนึ่งแก้วครับ',ex_k:'ガーフェー ローン ヌン ゲーオ クラップ',ex_j:'ホットコーヒーを1杯ください',cat:'drink',lvl:1},
+{id:126,th:'เบียร์',rom:'bia',k:'ビア',jp:'ビール',ex_th:'เบียร์สิงห์หนึ่งขวดครับ',ex_k:'ビア スィン ヌン クワット クラップ',ex_j:'シンハービール1本ください',cat:'drink',lvl:1},
+{id:127,th:'น้ำผลไม้',rom:'náam-phǒn-la-mái',k:'ナーム ポンラマイ',jp:'フルーツジュース',ex_th:'น้ำส้มคั้นสดครับ',ex_k:'ナーム ソム カン ソット クラップ',ex_j:'搾りたてオレンジジュースをください',cat:'drink',lvl:1},
+{id:128,th:'โค้ก',rom:'khôok',k:'コーク',jp:'コーラ',ex_th:'โค้กเย็นๆครับ',ex_k:'コーク イェン イェン クラップ',ex_j:'冷たいコーラをください',cat:'drink',lvl:1},
+{id:129,th:'นม',rom:'nom',k:'ノム',jp:'牛乳 / ミルク',ex_th:'กาแฟใส่นมด้วยครับ',ex_k:'ガーフェー サイ ノム ドゥアイ クラップ',ex_j:'コーヒーにミルクも入れてください',cat:'drink',lvl:1},
+{id:130,th:'ร้อน',rom:'róon',k:'ローン',jp:'熱い / 暑い',ex_th:'ขอร้อนครับ',ex_k:'コー ローン クラップ',ex_j:'ホット（温かい）でください',cat:'drink',lvl:1},
+{id:131,th:'เย็น',rom:'yen',k:'イェン',jp:'冷たい / 涼しい',ex_th:'ขอเย็นครับ',ex_k:'コー イェン クラップ',ex_j:'冷たいのをください',cat:'drink',lvl:1},
+
+// ── レストラン（rest）──────────────────
+{id:132,th:'ร้านอาหาร',rom:'ráan-aa-hǎan',k:'ラーン アーハーン',jp:'レストラン / 食堂',ex_th:'ร้านอาหารไทยดีๆมีไหมครับ',ex_k:'ラーン アーハーン タイ ディーディー ミー マイ クラップ',ex_j:'良いタイ料理の店はありますか？',cat:'rest',lvl:1},
+{id:133,th:'เมนู',rom:'me-nuu',k:'メヌー',jp:'メニュー',ex_th:'ขอเมนูด้วยครับ',ex_k:'コー メヌー ドゥアイ クラップ',ex_j:'メニューをください',cat:'rest',lvl:1},
+{id:134,th:'สั่ง',rom:'sàng',k:'サン',jp:'注文する',ex_th:'ขอสั่งอาหารได้เลยครับ',ex_k:'コー サン アーハーン ダイ ルーイ クラップ',ex_j:'注文してもいいですか？',cat:'rest',lvl:1},
+{id:135,th:'เก็บเงิน',rom:'gèp-ngoen',k:'ゲップ グーン',jp:'会計する / お勘定',ex_th:'เก็บเงินด้วยครับ',ex_k:'ゲップ グーン ドゥアイ クラップ',ex_j:'お会計をお願いします',cat:'rest',lvl:1},
+{id:136,th:'ช้อน',rom:'chóon',k:'チョーン',jp:'スプーン',ex_th:'ขอช้อนเพิ่มครับ',ex_k:'コー チョーン プーム クラップ',ex_j:'スプーンを追加でください',cat:'rest',lvl:1},
+{id:137,th:'ส้อม',rom:'sôm',k:'ソム',jp:'フォーク',ex_th:'ขอส้อมด้วยครับ',ex_k:'コー ソム ドゥアイ クラップ',ex_j:'フォークもください',cat:'rest',lvl:1},
+{id:138,th:'ตะเกียบ',rom:'ta-gìap',k:'タギアップ',jp:'箸',ex_th:'มีตะเกียบไหมครับ',ex_k:'ミー タギアップ マイ クラップ',ex_j:'箸はありますか？',cat:'rest',lvl:1},
+{id:139,th:'จาน',rom:'jaan',k:'ジャーン',jp:'皿 / 〜皿（料理の数え方）',ex_th:'ขอเพิ่มอีกจานครับ',ex_k:'コー プーム イーク ジャーン クラップ',ex_j:'もう1皿追加ください',cat:'rest',lvl:1},
+{id:140,th:'แก้ว',rom:'gâeo',k:'ゲーオ',jp:'コップ / グラス',ex_th:'ขอแก้วน้ำด้วยครับ',ex_k:'コー ゲーオ ナーム ドゥアイ クラップ',ex_j:'コップの水もください',cat:'rest',lvl:1},
+{id:141,th:'อิ่ม',rom:'ìm',k:'イム',jp:'お腹いっぱい',ex_th:'อิ่มแล้วครับ',ex_k:'イム レーオ クラップ',ex_j:'もうお腹いっぱいです',cat:'rest',lvl:1},
+{id:142,th:'หิว',rom:'hǐu',k:'ヒウ',jp:'お腹が空いている',ex_th:'หิวมากเลยครับ',ex_k:'ヒウ マーク ルーイ クラップ',ex_j:'とてもお腹が空いています',cat:'rest',lvl:1},
+{id:143,th:'แพ้อาหาร',rom:'phâe-aa-hǎan',k:'ペー アーハーン',jp:'食物アレルギー',ex_th:'แพ้กุ้งครับ',ex_k:'ペー グン クラップ',ex_j:'エビアレルギーです',cat:'rest',lvl:1},
+{id:144,th:'มังสวิรัติ',rom:'mang-sa-wí-rát',k:'マンサウィラット',jp:'ベジタリアン',ex_th:'ผมทานมังสวิรัติครับ',ex_k:'ポム ターン マンサウィラット クラップ',ex_j:'私はベジタリアンです',cat:'rest',lvl:2},
+{id:145,th:'อาหาร',rom:'aa-hǎan',k:'アーハーン',jp:'食べ物 / 食事',ex_th:'อาหารไทยอร่อยมากครับ',ex_k:'アーハーン タイ アロイ マーク クラップ',ex_j:'タイ料理はとても美味しいです',cat:'rest',lvl:1},
+
+// ── 交通・移動（trans）──────────────────
+{id:146,th:'ไป',rom:'bpai',k:'パイ',jp:'行く',ex_th:'ไปสนามบินยังไงครับ',ex_k:'パイ サナーム ビン ヤン ナイ クラップ',ex_j:'空港へはどうやって行きますか？',cat:'trans',lvl:1},
+{id:147,th:'มา',rom:'maa',k:'マー',jp:'来る',ex_th:'มาจากญี่ปุ่นครับ',ex_k:'マー ジャーク イープン クラップ',ex_j:'日本から来ました',cat:'trans',lvl:1},
+{id:148,th:'กลับ',rom:'glàp',k:'グラップ',jp:'帰る / 戻る',ex_th:'วันไหนกลับครับ',ex_k:'ワン ナイ グラップ クラップ',ex_j:'いつ帰りますか？',cat:'trans',lvl:1},
+{id:149,th:'รถแท็กซี่',rom:'rót-thék-sîi',k:'ロット テックスィー',jp:'タクシー',ex_th:'ช่วยเรียกแท็กซี่ให้หน่อยได้ไหมครับ',ex_k:'チュアイ リアック テックスィー ハイ ノイ ダイ マイ クラップ',ex_j:'タクシーを呼んでもらえますか？',cat:'trans',lvl:1},
+{id:150,th:'รถตุ๊กตุ๊ก',rom:'rót-túk-túk',k:'ロット トゥクトゥク',jp:'トゥクトゥク',ex_th:'ตุ๊กตุ๊กไปสยามเท่าไหร่ครับ',ex_k:'トゥクトゥク パイ サヤーム タオライ クラップ',ex_j:'サイアムまでトゥクトゥクでいくらですか？',cat:'trans',lvl:1},
+{id:151,th:'รถโดยสาร',rom:'rót-doo-sǎan',k:'ロット ドーイサーン',jp:'バス',ex_th:'รถโดยสารไปสนามบินมีไหมครับ',ex_k:'ロット ドーイサーン パイ サナームビン ミー マイ クラップ',ex_j:'空港行きのバスはありますか？',cat:'trans',lvl:2},
+{id:152,th:'รถไฟ',rom:'rót-fai',k:'ロット ファイ',jp:'電車 / 列車',ex_th:'รถไฟออกกี่โมงครับ',ex_k:'ロット ファイ オーク ギーモーン クラップ',ex_j:'電車は何時に出発しますか？',cat:'trans',lvl:1},
+{id:153,th:'BTS / รถไฟฟ้า',rom:'biitiiés / rót-fai-fáa',k:'ビーティーエス / ロット ファイファー',jp:'BTSスカイトレイン',ex_th:'ขึ้น BTS ที่ไหนครับ',ex_k:'クン ビーティーエス ティーナイ クラップ',ex_j:'BTSはどこから乗りますか？',cat:'trans',lvl:1},
+{id:154,th:'สนามบิน',rom:'sa-nǎam-bin',k:'サナーム ビン',jp:'空港',ex_th:'สนามบินสุวรรณภูมิครับ',ex_k:'サナーム ビン スワンナプーム クラップ',ex_j:'スワンナプーム空港です',cat:'trans',lvl:1},
+{id:155,th:'สถานี',rom:'sa-thǎa-nii',k:'サターニー',jp:'駅 / 警察署',ex_th:'สถานีรถไฟอยู่ที่ไหนครับ',ex_k:'サターニー ロット ファイ ユー ティーナイ クラップ',ex_j:'電車の駅はどこですか？',cat:'trans',lvl:1},
+{id:156,th:'ใกล้',rom:'glâi',k:'グライ',jp:'近い',ex_th:'ใกล้มากครับ',ex_k:'グライ マーク クラップ',ex_j:'とても近いです',cat:'trans',lvl:1},
+{id:157,th:'ไกล',rom:'glai',k:'グライ（↑）',jp:'遠い',ex_th:'ไกลมากไหมครับ',ex_k:'グライ マーク マイ クラップ',ex_j:'とても遠いですか？',cat:'trans',lvl:1},
+{id:158,th:'ซ้าย',rom:'sáai',k:'サーイ',jp:'左',ex_th:'เลี้ยวซ้ายครับ',ex_k:'リアオ サーイ クラップ',ex_j:'左に曲がってください',cat:'trans',lvl:1},
+{id:159,th:'ขวา',rom:'khwǎa',k:'クワー',jp:'右',ex_th:'เลี้ยวขวาครับ',ex_k:'リアオ クワー クラップ',ex_j:'右に曲がってください',cat:'trans',lvl:1},
+{id:160,th:'ตรงไป',rom:'trong-bpai',k:'トロン パイ',jp:'まっすぐ行く',ex_th:'ตรงไปเรื่อยๆครับ',ex_k:'トロン パイ ルーイ ルーイ クラップ',ex_j:'まっすぐ進んでください',cat:'trans',lvl:1},
+{id:161,th:'จอด',rom:'jòot',k:'ジョート',jp:'止まる / 停車する',ex_th:'จอดที่นี่ได้เลยครับ',ex_k:'ジョート ティー ニー ダイ ルーイ クラップ',ex_j:'ここで止めてください',cat:'trans',lvl:1},
+{id:162,th:'แผนที่',rom:'phǎen-thîi',k:'ペーン ティー',jp:'地図',ex_th:'มีแผนที่ไหมครับ',ex_k:'ミー ペーン ティー マイ クラップ',ex_j:'地図はありますか？',cat:'trans',lvl:1},
+{id:163,th:'เส้นทาง',rom:'sên-thaang',k:'セン ターン',jp:'道 / ルート',ex_th:'เส้นทางไหนดีที่สุดครับ',ex_k:'セン ターン ナイ ดีย ティーสッド クラップ',ex_j:'どのルートが一番良いですか？',cat:'trans',lvl:2},
+{id:164,th:'ถนน',rom:'tha-nǒn',k:'タノン',jp:'道路 / 通り',ex_th:'ถนนสุขุมวิทครับ',ex_k:'タノン スクムウィット クラップ',ex_j:'スクンビット通りです',cat:'trans',lvl:2},
+{id:165,th:'ติดรถ',rom:'tìt-rót',k:'ティット ロット',jp:'渋滞',ex_th:'ติดรถมากเลยครับ',ex_k:'ティット ロット マーク ルーイ クラップ',ex_j:'ひどい渋滞です',cat:'trans',lvl:1},
+
+// ── 買い物（shop）────────────────────────
+{id:166,th:'ตลาด',rom:'ta-làat',k:'タラート',jp:'市場',ex_th:'ตลาดนัดอยู่ที่ไหนครับ',ex_k:'タラート ナット ユー ティーナイ クラップ',ex_j:'ウイークエンドマーケットはどこですか？',cat:'shop',lvl:1},
+{id:167,th:'ห้างสรรพสินค้า',rom:'hâang-sàp-phá-sǐn-kháa',k:'ハーン サップパ スィン カー',jp:'デパート / ショッピングモール',ex_th:'ห้างสรรพสินค้าใกล้ๆมีไหมครับ',ex_k:'ハーン サップパ ยู ティーナイ クราップ',ex_j:'近くにショッピングモールはありますか？',cat:'shop',lvl:1},
+{id:168,th:'ซื้อ',rom:'súue',k:'スー',jp:'買う',ex_th:'ขอซื้ออันนี้ครับ',ex_k:'コー スー アン ニー クラップ',ex_j:'これを買いたいです',cat:'shop',lvl:1},
+{id:169,th:'ขาย',rom:'khǎai',k:'カーイ',jp:'売る',ex_th:'ขายอะไรบ้างครับ',ex_k:'カーイ アライ バーン クラップ',ex_j:'何を売っていますか？',cat:'shop',lvl:1},
+{id:170,th:'ราคา',rom:'raa-khaa',k:'ラーカー',jp:'値段 / 価格',ex_th:'ราคาเท่าไหร่ครับ',ex_k:'ラーカー タオライ クラップ',ex_j:'値段はいくらですか？',cat:'shop',lvl:1},
+{id:171,th:'ลด',rom:'lót',k:'ロット',jp:'割引 / 値引き',ex_th:'ลดราคาได้ไหมครับ',ex_k:'ロット ラーカー ダイ マイ クラップ',ex_j:'値引きできますか？',cat:'shop',lvl:1},
+{id:172,th:'แพง',rom:'phaeng',k:'ペーン',jp:'高い（値段）',ex_th:'แพงไปหน่อยครับ',ex_k:'ペーン パイ ノイ クラップ',ex_j:'少し高すぎます',cat:'shop',lvl:1},
+{id:173,th:'ถูก',rom:'thùuk',k:'トゥーク',jp:'安い / 正しい',ex_th:'ถูกมากเลยครับ',ex_k:'トゥーク マーク ルーイ クラップ',ex_j:'とても安いですね',cat:'shop',lvl:1},
+{id:174,th:'ขนาด',rom:'kha-nàat',k:'カナート',jp:'サイズ',ex_th:'มีขนาด L ไหมครับ',ex_k:'ミー カナート エル マイ クラップ',ex_j:'Lサイズはありますか？',cat:'shop',lvl:1},
+{id:175,th:'สี',rom:'sǐi',k:'スィー',jp:'色',ex_th:'มีสีอื่นไหมครับ',ex_k:'ミー スィー ウーン マイ クラップ',ex_j:'他の色はありますか？',cat:'shop',lvl:1},
+{id:176,th:'ลอง',rom:'loong',k:'ローン',jp:'試す / 試着する',ex_th:'ขอลองได้ไหมครับ',ex_k:'コー ローン ダイ マイ クラップ',ex_j:'試着できますか？',cat:'shop',lvl:1},
+{id:177,th:'จ่ายเงิน',rom:'jàai-ngoen',k:'ジャーイ グーン',jp:'支払う / 払う',ex_th:'จ่ายบัตรเครดิตได้ไหมครับ',ex_k:'ジャーイ バット クレーディット ダイ マイ クラップ',ex_j:'クレジットカードで払えますか？',cat:'shop',lvl:1},
+{id:178,th:'เงินทอน',rom:'ngoen-thoon',k:'グーン トーン',jp:'お釣り',ex_th:'เงินทอนครับ',ex_k:'グーン トーン クラップ',ex_j:'お釣りです',cat:'shop',lvl:1},
+{id:179,th:'ใบเสร็จ',rom:'bai-sèt',k:'バイ セット',jp:'レシート',ex_th:'ขอใบเสร็จด้วยครับ',ex_k:'コー バイ セット ドゥアイ クラップ',ex_j:'レシートをください',cat:'shop',lvl:1},
+{id:180,th:'ของที่ระลึก',rom:'khǒong-thîi-ra-lûek',k:'コーン ティー ラルーク',jp:'お土産',ex_th:'ของที่ระลึกดีๆมีไหมครับ',ex_k:'コーン ティー ラルーク ディーディー ミー マイ クラップ',ex_j:'良いお土産はありますか？',cat:'shop',lvl:1},
+
+// ── 体・健康（body）──────────────────────
+{id:181,th:'เจ็บ',rom:'jèp',k:'ジェップ',jp:'痛い / 痛む',ex_th:'เจ็บมากครับ',ex_k:'ジェップ マーク クラップ',ex_j:'とても痛いです',cat:'body',lvl:1},
+{id:182,th:'ไม่สบาย',rom:'mâi-sa-baai',k:'マイ サバーイ',jp:'体調が悪い / 気分が悪い',ex_th:'ไม่สบายครับ',ex_k:'マイ サバーイ クラップ',ex_j:'体調が悪いです',cat:'body',lvl:1},
+{id:183,th:'หมอ',rom:'mǒo',k:'モー',jp:'医者',ex_th:'อยากพบหมอครับ',ex_k:'ヤーク ポップ モー クラップ',ex_j:'医者に診てもらいたいです',cat:'body',lvl:1},
+{id:184,th:'โรงพยาบาล',rom:'roong-pha-yaa-baan',k:'ローン パヤーバーン',jp:'病院',ex_th:'โรงพยาบาลอยู่ที่ไหนครับ',ex_k:'ローン パヤーバーン ユー ティーナイ クラップ',ex_j:'病院はどこですか？',cat:'body',lvl:1},
+{id:185,th:'ยา',rom:'yaa',k:'ヤー',jp:'薬',ex_th:'ขอยาแก้ปวดครับ',ex_k:'コー ヤー ゲー プアット クラップ',ex_j:'鎮痛剤をください',cat:'body',lvl:1},
+{id:186,th:'ร้านขายยา',rom:'ráan-khǎai-yaa',k:'ラーン カーイ ヤー',jp:'薬局',ex_th:'ร้านขายยาอยู่ที่ไหนครับ',ex_k:'ラーン カーイ ヤー ユー ティーナイ クラップ',ex_j:'薬局はどこですか？',cat:'body',lvl:1},
+{id:187,th:'ปวดหัว',rom:'bpùat-hǔa',k:'プアット フア',jp:'頭痛',ex_th:'ปวดหัวมากครับ',ex_k:'プアット フア マーク クラップ',ex_j:'頭がひどく痛いです',cat:'body',lvl:1},
+{id:188,th:'ปวดท้อง',rom:'bpùat-thóong',k:'プアット トーン',jp:'腹痛 / お腹が痛い',ex_th:'ปวดท้องมากครับ',ex_k:'プアット トーン マーク クラップ',ex_j:'腹痛がひどいです',cat:'body',lvl:1},
+{id:189,th:'ไข้',rom:'khâi',k:'カイ',jp:'発熱 / 熱',ex_th:'มีไข้ครับ',ex_k:'ミー カイ クラップ',ex_j:'熱があります',cat:'body',lvl:1},
+{id:190,th:'อาเจียน',rom:'aa-jian',k:'アージーアン',jp:'嘔吐する / 吐く',ex_th:'คลื่นไส้อาเจียนครับ',ex_k:'クルーン サイ アージーアン クラップ',ex_j:'吐き気がして嘔吐しています',cat:'body',lvl:2},
+{id:191,th:'แพ้',rom:'phâe',k:'ペー',jp:'アレルギー / 負ける',ex_th:'แพ้ยาครับ',ex_k:'ペー ヤー クラップ',ex_j:'薬アレルギーがあります',cat:'body',lvl:1},
+{id:192,th:'ประกันสุขภาพ',rom:'bpra-gan-sùk-khà-phâap',k:'プラガン スックカパープ',jp:'医療保険',ex_th:'มีประกันสุขภาพครับ',ex_k:'ミー プラガン スックカパープ クラップ',ex_j:'医療保険に入っています',cat:'body',lvl:2},
+{id:193,th:'หัว',rom:'hǔa',k:'フア',jp:'頭',ex_th:'ปวดหัวครับ',ex_k:'プアット フア クラップ',ex_j:'頭が痛いです',cat:'body',lvl:2},
+{id:194,th:'ท้อง',rom:'thóong',k:'トーン',jp:'お腹',ex_th:'ท้องเสียครับ',ex_k:'トーン スィア クラップ',ex_j:'お腹を壊しています',cat:'body',lvl:1},
+{id:195,th:'มือ',rom:'muue',k:'ムー',jp:'手',ex_th:'ขอล้างมือหน่อยครับ',ex_k:'コー ラーン ムー ノイ クラップ',ex_j:'手を洗わせてください',cat:'body',lvl:2},
+
+// ── 家族・人（fam）────────────────────────
+{id:196,th:'พ่อ',rom:'phôo',k:'ポー',jp:'父 / お父さん',ex_th:'พ่อเป็นวิศวกรครับ',ex_k:'ポー ペン ウィットサウォーン クラップ',ex_j:'父はエンジニアです',cat:'fam',lvl:2},
+{id:197,th:'แม่',rom:'mâe',k:'メー',jp:'母 / お母さん',ex_th:'แม่อยู่ที่บ้านค่ะ',ex_k:'メー ユー ティー バーン カー',ex_j:'母は家にいます',cat:'fam',lvl:2},
+{id:198,th:'พี่',rom:'phîi',k:'ピー',jp:'兄・姉（年上のきょうだい）',ex_th:'พี่ชายอยู่ญี่ปุ่นครับ',ex_k:'ピー チャーイ ユー イープン クラップ',ex_j:'兄は日本にいます',cat:'fam',lvl:2},
+{id:199,th:'น้อง',rom:'nóong',k:'ノーン',jp:'弟・妹（年下のきょうだい）',ex_th:'น้องสาวน่ารักมากครับ',ex_k:'ノーン サーオ ナーラック マーク クラップ',ex_j:'妹はとても可愛いです',cat:'fam',lvl:2},
+{id:200,th:'เพื่อน',rom:'phûean',k:'プアン',jp:'友達',ex_th:'นี่คือเพื่อนจากญี่ปุ่นครับ',ex_k:'ニー クー プアン ジャーク イープン クラップ',ex_j:'これは日本からの友達です',cat:'fam',lvl:1},
+{id:201,th:'แฟน',rom:'faen',k:'フェーン',jp:'恋人 / パートナー',ex_th:'แฟนเป็นคนไทยค่ะ',ex_k:'フェーン ペン コン タイ カー',ex_j:'恋人はタイ人です',cat:'fam',lvl:2},
+{id:202,th:'สามี',rom:'sǎa-mii',k:'サーミー',jp:'夫',ex_th:'สามีทำงานที่กรุงเทพฯค่ะ',ex_k:'サーミー タムガーン ティー グルンテープ カー',ex_j:'夫はバンコクで働いています',cat:'fam',lvl:3},
+{id:203,th:'ภรรยา',rom:'phan-ra-yaa',k:'パンラヤー',jp:'妻',ex_th:'ภรรยาเป็นคนญี่ปุ่นครับ',ex_k:'パンラヤー ペン コน イープン クラップ',ex_j:'妻は日本人です',cat:'fam',lvl:3},
+{id:204,th:'ลูก',rom:'lûuk',k:'ルーク',jp:'子供 / 子',ex_th:'มีลูกสองคนครับ',ex_k:'ミー ルーク ソーン コン クラップ',ex_j:'子供が2人います',cat:'fam',lvl:2},
+{id:205,th:'ชาย',rom:'chaai',k:'チャーイ',jp:'男 / 男性',ex_th:'เด็กชายค่ะ',ex_k:'デック チャーイ カー',ex_j:'男の子です',cat:'fam',lvl:2},
+{id:206,th:'หญิง',rom:'yǐng',k:'イン',jp:'女 / 女性',ex_th:'เด็กหญิงค่ะ',ex_k:'デック イン カー',ex_j:'女の子です',cat:'fam',lvl:2},
+{id:207,th:'คนไทย',rom:'khon-thai',k:'コン タイ',jp:'タイ人',ex_th:'คุณเป็นคนไทยไหมครับ',ex_k:'クン ペน コン タイ マイ クラップ',ex_j:'タイ人ですか？',cat:'fam',lvl:1},
+{id:208,th:'คนญี่ปุ่น',rom:'khon-yîi-bpùn',k:'コン イープン',jp:'日本人',ex_th:'ผมเป็นคนญี่ปุ่นครับ',ex_k:'ポム ペン コン イープン クラップ',ex_j:'私は日本人です',cat:'fam',lvl:1},
+
+// ── 場所・施設（place）──────────────────
+{id:209,th:'โรงแรม',rom:'roong-raem',k:'ローン レーム',jp:'ホテル',ex_th:'โรงแรมนี้ดีมากครับ',ex_k:'ローン レーム ニー ディー マーク クラップ',ex_j:'このホテルはとても良いです',cat:'place',lvl:1},
+{id:210,th:'ห้องน้ำ',rom:'hông-náam',k:'ホン ナーム',jp:'トイレ / バスルーム',ex_th:'ห้องน้ำอยู่ที่ไหนครับ',ex_k:'ホン ナーム ユー ティーナイ クラップ',ex_j:'トイレはどこですか？',cat:'place',lvl:1},
+{id:211,th:'วัด',rom:'wát',k:'ワット',jp:'寺院（タイの仏教寺院）',ex_th:'วัดพระแก้วอยู่ไกลไหมครับ',ex_k:'ワット プラ ゲーオ ユー グライ マイ クラップ',ex_j:'ワット・プラ・ゲーオは遠いですか？',cat:'place',lvl:1},
+{id:212,th:'ชายหาด',rom:'chaai-hàat',k:'チャーイ ハート',jp:'ビーチ / 海岸',ex_th:'ชายหาดสวยมากครับ',ex_k:'チャーイ ハート スワイ マーク クラップ',ex_j:'ビーチがとても綺麗です',cat:'place',lvl:1},
+{id:213,th:'ภูเขา',rom:'phuu-khǎo',k:'プー カオ',jp:'山',ex_th:'ภูเขาสูงมากครับ',ex_k:'プー カオ スーン マーク クラップ',ex_j:'山がとても高いです',cat:'place',lvl:2},
+{id:214,th:'แม่น้ำ',rom:'mâe-náam',k:'メー ナーム',jp:'川',ex_th:'แม่น้ำเจ้าพระยาสวยมากค่ะ',ex_k:'メー ナーム チャオ プラヤー スワイ マーク カー',ex_j:'チャオプラヤー川はとても綺麗',cat:'place',lvl:2},
+{id:215,th:'กรุงเทพฯ',rom:'grung-thêep',k:'グルンテープ',jp:'バンコク',ex_th:'กรุงเทพฯเป็นเมืองที่ชอบมากครับ',ex_k:'グルンテープ ペン ムアン ティー チョープ マーク クラップ',ex_j:'バンコクはとても好きな街です',cat:'place',lvl:1},
+{id:216,th:'เชียงใหม่',rom:'chiang-mài',k:'チェン マイ',jp:'チェンマイ',ex_th:'เชียงใหม่อากาศดีกว่ากรุงเทพฯครับ',ex_k:'チェンマイ アーカート ディー グワー グルンテープ クラップ',ex_j:'チェンマイはバンコクより気候が良い',cat:'place',lvl:1},
+{id:217,th:'ภูเก็ต',rom:'phuuukèt',k:'プーケット',jp:'プーケット',ex_th:'ภูเก็ตสวยมากครับ',ex_k:'プーケット スワイ マーク クラップ',ex_j:'プーケットはとても綺麗です',cat:'place',lvl:1},
+{id:218,th:'ธนาคาร',rom:'tha-naa-khaan',k:'タナーカーン',jp:'銀行',ex_th:'ธนาคารอยู่ที่ไหนครับ',ex_k:'タナーカーン ユー ティーナイ クラップ',ex_j:'銀行はどこですか？',cat:'place',lvl:1},
+{id:219,th:'ตู้ATM',rom:'tûu-ei-thii-em',k:'トゥー エーティーエム',jp:'ATM',ex_th:'ตู้ATMอยู่ใกล้ๆไหมครับ',ex_k:'トゥー エーティーエム ユー グライグライ マイ クラップ',ex_j:'近くにATMはありますか？',cat:'place',lvl:1},
+{id:220,th:'ที่พัก',rom:'thîi-phák',k:'ティー パック',jp:'宿泊施設 / 宿',ex_th:'ที่พักราคาถูกมีไหมครับ',ex_k:'ティー パック ラーカー トゥーク ミー マイ クラップ',ex_j:'安い宿はありますか？',cat:'place',lvl:1},
+{id:221,th:'สวนสาธารณะ',rom:'sǔan-sǎa-thaa-ra-ná',k:'スワン サーターラナ',jp:'公園',ex_th:'สวนลุมพินีอยู่ไกลไหมครับ',ex_k:'スワン ルムピニー ユー グライ マイ クラップ',ex_j:'ルンピニー公園は遠いですか？',cat:'place',lvl:2},
+{id:222,th:'ตลาดนัด',rom:'ta-làat-nát',k:'タラート ナット',jp:'ウィークエンドマーケット',ex_th:'ตลาดนัดจตุจักรสนุกมากครับ',ex_k:'タラート ナット チャトゥチャック サヌック マーク クラップ',ex_j:'チャトゥチャックマーケットはとても楽しい',cat:'place',lvl:1},
+
+// ── 形容詞・感情（adj）──────────────────
+{id:223,th:'ดี',rom:'dii',k:'ディー',jp:'良い / 上手',ex_th:'ดีมากครับ',ex_k:'ディー マーク クラップ',ex_j:'とても良いです',cat:'adj',lvl:1},
+{id:224,th:'สวย',rom:'sǔuai',k:'スワイ',jp:'美しい / 綺麗',ex_th:'สวยมากเลยค่ะ',ex_k:'スワイ マーク ルーイ カー',ex_j:'とても綺麗ですね',cat:'adj',lvl:1},
+{id:225,th:'น่ารัก',rom:'nâa-rák',k:'ナーラック',jp:'可愛い',ex_th:'น่ารักมากค่ะ',ex_k:'ナーラック マーク カー',ex_j:'とても可愛いですね',cat:'adj',lvl:1},
+{id:226,th:'สนุก',rom:'sa-nùk',k:'サヌック',jp:'楽しい / 面白い',ex_th:'สนุกมากเลยครับ',ex_k:'サヌック マーク ルーイ クラップ',ex_j:'とても楽しいです',cat:'adj',lvl:1},
+{id:227,th:'สบาย',rom:'sa-baai',k:'サバーイ',jp:'気持ちいい / 快適 / 楽',ex_th:'สบายใจมากครับ',ex_k:'サバーイ ジャイ マーク クラップ',ex_j:'とても気持ちが楽です',cat:'adj',lvl:1},
+{id:228,th:'ง่าย',rom:'ngâai',k:'ガーイ',jp:'簡単 / 易しい',ex_th:'ภาษาไทยง่ายไหมครับ',ex_k:'パーサー タイ ガーイ マイ クラップ',ex_j:'タイ語は簡単ですか？',cat:'adj',lvl:1},
+{id:229,th:'ยาก',rom:'yâak',k:'ヤーク',jp:'難しい / 困難',ex_th:'ยากมากครับ',ex_k:'ヤーク マーク クラップ',ex_j:'とても難しいです',cat:'adj',lvl:1},
+{id:230,th:'ใหญ่',rom:'yài',k:'ヤイ',jp:'大きい',ex_th:'ใหญ่มากครับ',ex_k:'ヤイ マーク クラップ',ex_j:'とても大きいです',cat:'adj',lvl:1},
+{id:231,th:'เล็ก',rom:'lék',k:'レック',jp:'小さい',ex_th:'เล็กไปหน่อยครับ',ex_k:'レック パイ ノイ クラップ',ex_j:'少し小さいです',cat:'adj',lvl:1},
+{id:232,th:'สูง',rom:'sǔung',k:'スーン',jp:'高い（身長・高さ）/ 背が高い',ex_th:'สูงมากครับ',ex_k:'スーン マーク クラップ',ex_j:'とても背が高いです',cat:'adj',lvl:2},
+{id:233,th:'ต่ำ',rom:'tàm',k:'タム',jp:'低い / 下',ex_th:'ราคาต่ำลงครับ',ex_k:'ラーカー タム ロン クラップ',ex_j:'値段が下がりました',cat:'adj',lvl:2},
+{id:234,th:'เร็ว',rom:'reo',k:'レオ',jp:'速い / 早い',ex_th:'เร็วมากครับ',ex_k:'レオ マーク クラップ',ex_j:'とても速いです',cat:'adj',lvl:1},
+{id:235,th:'แข็งแรง',rom:'khǎeng-raeng',k:'ケーン レーン',jp:'元気 / 丈夫 / 強い',ex_th:'แข็งแรงดีนะครับ',ex_k:'ケーン レーン ディー ナ クラップ',ex_j:'元気そうですね',cat:'adj',lvl:2},
+{id:236,th:'เหนื่อย',rom:'nùeai',k:'ヌアイ',jp:'疲れた',ex_th:'เหนื่อยมากเลยครับ',ex_k:'ヌアイ マーク ルーイ クラップ',ex_j:'とても疲れました',cat:'adj',lvl:1},
+{id:237,th:'ดีใจ',rom:'dii-jai',k:'ディー ジャイ',jp:'嬉しい',ex_th:'ดีใจมากเลยที่ได้เจอครับ',ex_k:'ディー ジャイ マーク ルーイ ティー ダイ ジャー クラップ',ex_j:'会えてとても嬉しいです',cat:'adj',lvl:1},
+{id:238,th:'เสียใจ',rom:'sǐa-jai',k:'スィア ジャイ',jp:'悲しい / 残念',ex_th:'เสียใจมากครับ',ex_k:'スィア ジャイ マーク クラップ',ex_j:'とても残念です',cat:'adj',lvl:2},
+{id:239,th:'กลัว',rom:'glua',k:'グルア',jp:'怖い / 恐れる',ex_th:'กลัวงูครับ',ex_k:'グルア グー クラップ',ex_j:'ヘビが怖いです',cat:'adj',lvl:2},
+{id:240,th:'ชอบ',rom:'chôop',k:'チョープ',jp:'好き / 気に入る',ex_th:'ชอบกรุงเทพฯมากครับ',ex_k:'チョープ グルンテープ マーク クラップ',ex_j:'バンコクがとても好きです',cat:'adj',lvl:1},
+{id:241,th:'รัก',rom:'rák',k:'ラック',jp:'愛する / 愛',ex_th:'รักเมืองไทยครับ',ex_k:'ラック ムアン タイ クラップ',ex_j:'タイが大好きです',cat:'adj',lvl:1},
+{id:242,th:'ใจดี',rom:'jai-dii',k:'ジャイ ディー',jp:'親切 / 心が良い',ex_th:'คนไทยใจดีมากครับ',ex_k:'コン タイ ジャイ ディー マーク クラップ',ex_j:'タイ人はとても親切です',cat:'adj',lvl:1},
+{id:243,th:'ตื่นเต้น',rom:'tùen-tên',k:'トゥーン テン',jp:'興奮する / ワクワクする',ex_th:'ตื่นเต้นมากเลยครับ',ex_k:'トゥーン テン マーク ルーイ クラップ',ex_j:'とてもワクワクしています',cat:'adj',lvl:2},
+{id:244,th:'ร้อน',rom:'róon',k:'ローン',jp:'暑い / 熱い',ex_th:'ร้อนมากเลยครับ',ex_k:'ローン マーก ルーイ クラップ',ex_j:'とても暑いです',cat:'adj',lvl:1},
+{id:245,th:'ใหม่',rom:'mài',k:'マイ',jp:'新しい',ex_th:'ใหม่มากครับ',ex_k:'マイ マーク クラップ',ex_j:'とても新しいです',cat:'adj',lvl:2},
+{id:246,th:'เก่า',rom:'gào',k:'ガオ',jp:'古い',ex_th:'วัดนี้เก่าแก่มากครับ',ex_k:'ワット ニー ガオ ゲー マーク クラップ',ex_j:'この寺はとても古いです',cat:'adj',lvl:2},
+{id:247,th:'สะอาด',rom:'sa-àat',k:'サアート',jp:'清潔 / きれい',ex_th:'ห้องสะอาดมากครับ',ex_k:'ホン サアート マーク クラップ',ex_j:'部屋がとても清潔です',cat:'adj',lvl:1},
+{id:248,th:'สกปรก',rom:'sòk-ga-bpròk',k:'ソックガプロック',jp:'汚い',ex_th:'สกปรกมากครับ',ex_k:'ソックガプロック マーク クラップ',ex_j:'とても汚いです',cat:'adj',lvl:2},
+
+// ── 動詞（verb）──────────────────────────
+{id:249,th:'กิน / ทาน',rom:'gin / thaan',k:'ギン / ターン',jp:'食べる（ギン=カジュアル、ターン=丁寧）',ex_th:'คุณกินข้าวหรือยังครับ',ex_k:'クン ギン カーオ ルー ヤン クラップ',ex_j:'もう食事しましたか？',cat:'verb',lvl:1},
+{id:250,th:'ดื่ม',rom:'dùuem',k:'ドゥーム',jp:'飲む',ex_th:'ดื่มน้ำด้วยครับ',ex_k:'ドゥーム ナーム ドゥアイ クラップ',ex_j:'水も飲んでください',cat:'verb',lvl:1},
+{id:251,th:'นอน',rom:'noon',k:'ノーン',jp:'寝る / 横になる',ex_th:'นอนหลับดีนะครับ',ex_k:'ノーン ラップ ディー ナ クラップ',ex_j:'よく眠れますように',cat:'verb',lvl:1},
+{id:252,th:'ตื่น',rom:'tùuen',k:'トゥーン',jp:'起きる / 目が覚める',ex_th:'ตื่นเช้ามากครับ',ex_k:'トゥーン チャオ マーク クラップ',ex_j:'とても早く起きました',cat:'verb',lvl:2},
+{id:253,th:'นั่ง',rom:'nâng',k:'ナン',jp:'座る',ex_th:'นั่งที่นี่ได้เลยครับ',ex_k:'ナン ティー ニー ダイ ลูイ クラップ',ex_j:'ここに座ってください',cat:'verb',lvl:1},
+{id:254,th:'ยืน',rom:'yuuen',k:'ユーン',jp:'立つ',ex_th:'ยืนตรงนี้ครับ',ex_k:'ユーン トロン ニー クラップ',ex_j:'ここに立ってください',cat:'verb',lvl:2},
+{id:255,th:'เดิน',rom:'dooen',k:'ドーン',jp:'歩く',ex_th:'เดินไปได้เลยครับ',ex_k:'ドーン パイ ダイ ルーイ クラップ',ex_j:'歩いて行けます',cat:'verb',lvl:1},
+{id:256,th:'วิ่ง',rom:'wîng',k:'ウィン',jp:'走る',ex_th:'วิ่งออกกำลังกายทุกเช้าครับ',ex_k:'ウィン オーク ガムラン ガーイ トゥック チャオ クラップ',ex_j:'毎朝ランニングします',cat:'verb',lvl:2},
+{id:257,th:'ดู',rom:'duu',k:'ドゥー',jp:'見る / 観る',ex_th:'ดูหนังด้วยกันไหมครับ',ex_k:'ドゥー ナン ドゥアイガン マイ クラップ',ex_j:'一緒に映画を見ませんか？',cat:'verb',lvl:1},
+{id:258,th:'ฟัง',rom:'fang',k:'ファン',jp:'聞く / 聴く',ex_th:'ฟังไม่ถนัดครับ',ex_k:'ファン マイ タナット クラップ',ex_j:'よく聞き取れません',cat:'verb',lvl:1},
+{id:259,th:'พูด',rom:'phûut',k:'プート',jp:'話す',ex_th:'พูดภาษาไทยได้นิดหน่อยครับ',ex_k:'プート パーサー タイ ダイ ニット ノイ クラップ',ex_j:'タイ語が少し話せます',cat:'verb',lvl:1},
+{id:260,th:'อ่าน',rom:'àan',k:'アーン',jp:'読む',ex_th:'อ่านภาษาไทยไม่ออกครับ',ex_k:'アーン パーサー タイ マイ オーク クラップ',ex_j:'タイ語が読めません',cat:'verb',lvl:1},
+{id:261,th:'เขียน',rom:'khǐan',k:'キアン',jp:'書く',ex_th:'เขียนชื่อให้ด้วยได้ไหมครับ',ex_k:'キアン チュー ハイ ドゥアイ ダイ マイ クラップ',ex_j:'名前を書いてもらえますか？',cat:'verb',lvl:2},
+{id:262,th:'รู้',rom:'rúu',k:'ルー',jp:'知る / 知っている',ex_th:'ไม่รู้ครับ',ex_k:'マイ ルー クラップ',ex_j:'知りません',cat:'verb',lvl:1},
+{id:263,th:'จำ',rom:'jam',k:'ジャム',jp:'覚えている / 記憶する',ex_th:'จำได้ครับ',ex_k:'ジャム ダイ クラップ',ex_j:'覚えています',cat:'verb',lvl:2},
+{id:264,th:'ลืม',rom:'luuem',k:'ルーム',jp:'忘れる',ex_th:'ลืมแล้วครับ',ex_k:'ルーム レーオ クラップ',ex_j:'忘れてしまいました',cat:'verb',lvl:2},
+{id:265,th:'เปิด',rom:'bpòet',k:'プート',jp:'開ける / オンにする',ex_th:'เปิดแอร์ด้วยนะครับ',ex_k:'プート エア ドゥアイ ナ クラップ',ex_j:'エアコンをつけてください',cat:'verb',lvl:1},
+{id:266,th:'ปิด',rom:'bpìt',k:'ピット',jp:'閉める / オフにする',ex_th:'ปิดประตูด้วยครับ',ex_k:'ピット プラトゥー ドゥアイ クラップ',ex_j:'ドアを閉めてください',cat:'verb',lvl:1},
+{id:267,th:'ถาม',rom:'thǎam',k:'ターム',jp:'聞く / 質問する',ex_th:'ขอถามหน่อยได้ไหมครับ',ex_k:'コー ターム ノイ ダイ マイ クラップ',ex_j:'少し聞いてもいいですか？',cat:'verb',lvl:1},
+{id:268,th:'ตอบ',rom:'tòop',k:'トープ',jp:'答える',ex_th:'ตอบถูกครับ',ex_k:'トープ トゥーク クラップ',ex_j:'正解です',cat:'verb',lvl:2},
+{id:269,th:'รอ',rom:'roo',k:'ロー',jp:'待つ',ex_th:'รอสักครู่ครับ',ex_k:'ロー サック クルー クラップ',ex_j:'少し待ってください',cat:'verb',lvl:1},
+{id:270,th:'มาถึง',rom:'maa-thǔeng',k:'マー トゥン',jp:'到着する',ex_th:'มาถึงแล้วครับ',ex_k:'マー トゥン レーオ クラップ',ex_j:'到着しました',cat:'verb',lvl:1},
+{id:271,th:'ออก',rom:'òok',k:'オーク',jp:'出る / 出発する',ex_th:'ออกกี่โมงครับ',ex_k:'オーク ギーモーン クラップ',ex_j:'何時に出発しますか？',cat:'verb',lvl:1},
+{id:272,th:'ช่วย',rom:'chûuai',k:'チュアイ',jp:'助ける / 手伝う',ex_th:'ช่วยผมหน่อยได้ไหมครับ',ex_k:'チュアイ ポム ノイ ダイ マイ クラップ',ex_j:'少し手伝ってもらえますか？',cat:'verb',lvl:1},
+{id:273,th:'เอา',rom:'ao',k:'アオ',jp:'取る / 欲しい / 持っていく',ex_th:'เอาอันนี้ครับ',ex_k:'アオ アン ニー クラップ',ex_j:'これをもらいます（これにします）',cat:'verb',lvl:1},
+{id:274,th:'ให้',rom:'hâi',k:'ハイ',jp:'あげる / 〜させる / くれる',ex_th:'ให้ผมด้วยได้ไหมครับ',ex_k:'ハイ ポム ドゥアイ ダイ マイ クラップ',ex_j:'私にもくれますか？',cat:'verb',lvl:1},
+{id:275,th:'ต้องการ',rom:'tôong-gaan',k:'トーン ガーン',jp:'必要とする / 〜がほしい',ex_th:'ต้องการความช่วยเหลือครับ',ex_k:'トーン ガーン クワーム チュアイ ルア クラップ',ex_j:'助けが必要です',cat:'verb',lvl:1},
+
+// ── 動詞（応用 verb2）────────────────────
+{id:276,th:'แลกเงิน',rom:'lâek-ngoen',k:'レーク グーン',jp:'両替する',ex_th:'แลกเงินที่ไหนดีครับ',ex_k:'レーก グーン ティーナイ ดีย クラップ',ex_j:'どこで両替するのがいいですか？',cat:'verb2',lvl:1},
+{id:277,th:'จอง',rom:'joong',k:'ジョーン',jp:'予約する',ex_th:'จองโต๊ะได้ไหมครับ',ex_k:'ジョーン トー ダイ マイ クラップ',ex_j:'テーブルを予約できますか？',cat:'verb2',lvl:1},
+{id:278,th:'เช็คอิน',rom:'chék-in',k:'チェック イン',jp:'チェックイン',ex_th:'เช็คอินกี่โมงครับ',ex_k:'チェックイン ギーモーン クラップ',ex_j:'チェックインは何時ですか？',cat:'verb2',lvl:1},
+{id:279,th:'เช็คเอาท์',rom:'chék-áot',k:'チェック アウト',jp:'チェックアウト',ex_th:'เช็คเอาท์กี่โมงครับ',ex_k:'チェック アウト ギーモーン クラップ',ex_j:'チェックアウトは何時ですか？',cat:'verb2',lvl:1},
+{id:280,th:'ถ่ายรูป',rom:'thàai-rûup',k:'タイ ルーップ',jp:'写真を撮る',ex_th:'ถ่ายรูปด้วยกันได้ไหมครับ',ex_k:'タイ ルーップ ドゥアイガン ダイ マイ クラップ',ex_j:'一緒に写真を撮ってもいいですか？',cat:'verb2',lvl:1},
+{id:281,th:'ต่อรอง',rom:'tòo-roong',k:'トー ローン',jp:'値段交渉する',ex_th:'ต่อรองราคาได้ไหมครับ',ex_k:'トー ローン ラーカー ダイ マイ クラップ',ex_j:'値段交渉できますか？',cat:'verb2',lvl:1},
+{id:282,th:'แนะนำ',rom:'náe-nam',k:'ネー ナム',jp:'おすすめする / 紹介する',ex_th:'แนะนำร้านอาหารดีๆหน่อยครับ',ex_k:'ネー ナム ラーン アーハーン ディーディー ノイ クラップ',ex_j:'良いレストランを教えてください',cat:'verb2',lvl:1},
+{id:283,th:'โทร',rom:'thoo',k:'トー',jp:'電話する',ex_th:'โทรหาผมได้เลยครับ',ex_k:'トー ハー ポム ダイ ルーイ クラップ',ex_j:'いつでも電話してください',cat:'verb2',lvl:1},
+{id:284,th:'ส่ง',rom:'sòng',k:'ソン',jp:'送る / 届ける',ex_th:'ส่งให้ที่โรงแรมได้ไหมครับ',ex_k:'ソン ハイ ティー ローン レーム ダイ マイ クラップ',ex_j:'ホテルに届けてもらえますか？',cat:'verb2',lvl:2},
+{id:285,th:'หา',rom:'hǎa',k:'ハー',jp:'探す',ex_th:'หาที่พักอยู่ครับ',ex_k:'ハー ティー パック ユー クラップ',ex_j:'宿を探しています',cat:'verb2',lvl:1},
+{id:286,th:'ผ่าน',rom:'phàan',k:'パーン',jp:'通る / 通過する',ex_th:'ผ่านสยามได้ไหมครับ',ex_k:'パーン サヤーム ダイ マイ クラップ',ex_j:'サイアムを通れますか？',cat:'verb2',lvl:2},
+{id:287,th:'เปลี่ยน',rom:'bplian',k:'プリアン',jp:'変える / 乗り換える',ex_th:'ต้องเปลี่ยนรถที่ไหนครับ',ex_k:'トーン プリアン ロット ティーナイ クラップ',ex_j:'どこで乗り換えますか？',cat:'verb2',lvl:2},
+{id:288,th:'ลุก',rom:'lûk',k:'ルック',jp:'立ち上がる',ex_th:'ลุกขึ้นครับ',ex_k:'ルック クン クラップ',ex_j:'立ち上がってください',cat:'verb2',lvl:3},
+
+// ── 自然・天気（nature）──────────────────
+{id:289,th:'อากาศ',rom:'aa-kàat',k:'アーカート',jp:'天気 / 気候',ex_th:'อากาศดีมากวันนี้ครับ',ex_k:'アーカート ดีย マーค ワン ニー クラップ',ex_j:'今日は天気がとても良いです',cat:'nature',lvl:1},
+{id:290,th:'ฝน',rom:'fǒn',k:'フォン',jp:'雨',ex_th:'ฝนจะตกครับ',ex_k:'フォン チャ トック クラップ',ex_j:'雨が降りそうです',cat:'nature',lvl:1},
+{id:291,th:'แดด',rom:'dàet',k:'デート',jp:'日差し / 太陽の光',ex_th:'แดดแรงมากครับ',ex_k:'デート レーン マーク クラップ',ex_j:'日差しがとても強いです',cat:'nature',lvl:1},
+{id:292,th:'ลม',rom:'lom',k:'ロム',jp:'風',ex_th:'ลมแรงครับ',ex_k:'ロム レーン クラップ',ex_j:'風が強いです',cat:'nature',lvl:2},
+{id:293,th:'ทะเล',rom:'tha-le',k:'タレー',jp:'海',ex_th:'ทะเลสวยมากครับ',ex_k:'タレー スワイ マーク クラップ',ex_j:'海がとても綺麗です',cat:'nature',lvl:1},
+{id:294,th:'ดอกไม้',rom:'dòok-mái',k:'ドーク マイ',jp:'花',ex_th:'ดอกไม้สวยมากครับ',ex_k:'ドーク マイ スワイ マーク クラップ',ex_j:'花がとても綺麗です',cat:'nature',lvl:2},
+{id:295,th:'ต้นไม้',rom:'tôn-mái',k:'トン マイ',jp:'木',ex_th:'ต้นไม้ใหญ่มากครับ',ex_k:'トン マイ ヤイ マーク クラップ',ex_j:'木がとても大きいです',cat:'nature',lvl:2},
+{id:296,th:'สัตว์',rom:'sàt',k:'サット',jp:'動物',ex_th:'ชอบสัตว์มากครับ',ex_k:'チョープ サット マーク クラップ',ex_j:'動物がとても好きです',cat:'nature',lvl:2},
+{id:297,th:'ช้าง',rom:'cháang',k:'チャーン',jp:'象',ex_th:'ช้างเป็นสัญลักษณ์ไทยครับ',ex_k:'チャーン ペン サンラック サン タイ クラップ',ex_j:'象はタイのシンボルです',cat:'nature',lvl:1},
+
+// ── 日常生活（daily）──────────────────────
+{id:298,th:'บ้าน',rom:'bâan',k:'バーン',jp:'家 / 家庭',ex_th:'กลับบ้านดึกครับ',ex_k:'グラップ バーン ดึก クラップ',ex_j:'遅く家に帰ります',cat:'daily',lvl:1},
+{id:299,th:'ห้อง',rom:'hông',k:'ホン',jp:'部屋',ex_th:'ห้องพักอยู่ชั้นสองครับ',ex_k:'ホン パック ユー チャン ソーン クラップ',ex_j:'部屋は2階にあります',cat:'daily',lvl:1},
+{id:300,th:'กุญแจ',rom:'gun-jae',k:'グン ジェー',jp:'鍵',ex_th:'ลืมกุญแจครับ',ex_k:'ルーム グン ジェー クラップ',ex_j:'鍵を忘れました',cat:'daily',lvl:1},
+{id:301,th:'เสื้อผ้า',rom:'sûea-phâa',k:'スア パー',jp:'服 / 衣類',ex_th:'เสื้อผ้าไทยสวยมากครับ',ex_k:'スア パー タイ スワイ マーク クラップ',ex_j:'タイの服はとても綺麗です',cat:'daily',lvl:2},
+{id:302,th:'รองเท้า',rom:'roong-tháo',k:'ローン タオ',jp:'靴',ex_th:'ถอดรองเท้าก่อนเข้านะครับ',ex_k:'タート ローン タオ ゴーン カオ ナ クラップ',ex_j:'入る前に靴を脱いでください',cat:'daily',lvl:1},
+{id:303,th:'ซื้อของ',rom:'súue-khǒong',k:'スー コーン',jp:'買い物する',ex_th:'ออกไปซื้อของครับ',ex_k:'オーク パイ スー コーン クラップ',ex_j:'買い物に出かけます',cat:'daily',lvl:1},
+{id:304,th:'ทำงาน',rom:'tham-ngaan',k:'タム ガーン',jp:'仕事する / 働く',ex_th:'ทำงานที่กรุงเทพฯครับ',ex_k:'タム ガーン ティー グルンテープ クラップ',ex_j:'バンコクで働いています',cat:'daily',lvl:1},
+{id:305,th:'โทรศัพท์',rom:'thoo-ra-sàp',k:'トーラサップ',jp:'電話 / 携帯電話',ex_th:'โทรศัพท์หายครับ',ex_k:'トーラサップ ハーイ クラップ',ex_j:'携帯をなくしました',cat:'daily',lvl:1},
+{id:306,th:'อินเทอร์เน็ต',rom:'in-thoe-nét',k:'インターネット',jp:'インターネット',ex_th:'มี wifi ไหมครับ',ex_k:'ミー ワイファイ マイ クラップ',ex_j:'WiFiはありますか？',cat:'daily',lvl:1},
+{id:307,th:'รหัส',rom:'ra-hàt',k:'ラハット',jp:'パスワード / コード',ex_th:'รหัส wifi คืออะไรครับ',ex_k:'ラハット ワイファイ クー アライ クラップ',ex_j:'WiFiのパスワードは何ですか？',cat:'daily',lvl:1},
+{id:308,th:'แบตเตอรี่',rom:'bàet-tòe-rîi',k:'ベット トゥーリー',jp:'バッテリー',ex_th:'แบตเตอรี่หมดแล้วครับ',ex_k:'ベット トゥーリー モット レーオ クラップ',ex_j:'バッテリーが切れました',cat:'daily',lvl:1},
+{id:309,th:'ที่ชาร์จ',rom:'thîi-châat',k:'ティー チャート',jp:'充電器',ex_th:'มีที่ชาร์จโทรศัพท์ไหมครับ',ex_k:'ミー ティー チャート トーラサップ マイ クラップ',ex_j:'スマホの充電器はありますか？',cat:'daily',lvl:1},
+{id:310,th:'แผนการเดินทาง',rom:'phǎen-gaan-dooen-thaang',k:'ペーン ガーン ドーン ターン',jp:'旅行プラン / 旅程',ex_th:'แผนการเดินทางพรุ่งนี้ครับ',ex_k:'ペーン ガーン ドーン ターン プルン ニー クラップ',ex_j:'明日の旅行プランです',cat:'daily',lvl:2},
+
+// ── 緊急・重要（emer）────────────────────
+{id:311,th:'ช่วยด้วย',rom:'chûuai-dûuai',k:'チュアイ ドゥアイ',jp:'助けてください！',ex_th:'ช่วยด้วยครับ！',ex_k:'チュアイ ドゥアイ クラップ',ex_j:'助けてください！（緊急）',cat:'emer',lvl:1},
+{id:312,th:'ตำรวจ',rom:'tam-rùat',k:'タムルアット',jp:'警察',ex_th:'ช่วยโทรเรียกตำรวจด้วยครับ',ex_k:'チュアイ トー リアック タムルアット ドゥアイ クラップ',ex_j:'警察を呼んでください',cat:'emer',lvl:1},
+{id:313,th:'ไฟไหม้',rom:'fai-mâi',k:'ファイ マイ',jp:'火事',ex_th:'ไฟไหม้ครับ！',ex_k:'ファイ マイ クラップ',ex_j:'火事です！',cat:'emer',lvl:1},
+{id:314,th:'ขโมย',rom:'kha-mooi',k:'カモーイ',jp:'泥棒 / 盗む',ex_th:'โดนขโมยกระเป๋าครับ',ex_k:'ドーン カモーイ グラポウ クラップ',ex_j:'バッグを盗まれました',cat:'emer',lvl:1},
+{id:315,th:'หาย',rom:'hǎai',k:'ハーイ',jp:'なくなる / 迷子になる',ex_th:'กระเป๋าสตางค์หายครับ',ex_k:'グラポウ サタン ハーイ クラップ',ex_j:'財布をなくしました',cat:'emer',lvl:1},
+{id:316,th:'อุบัติเหตุ',rom:'ù-bàt-ti-hèet',k:'ウバッティヘート',jp:'事故',ex_th:'เกิดอุบัติเหตุครับ',ex_k:'ゴート ウバッティヘート クラップ',ex_j:'事故が起きました',cat:'emer',lvl:1},
+{id:317,th:'รถพยาบาล',rom:'rót-pha-yaa-baan',k:'ロット パヤーバーン',jp:'救急車',ex_th:'ช่วยเรียกรถพยาบาลด้วยครับ',ex_k:'チュアイ リアック ロット パヤーバーン ドゥアイ クラップ',ex_j:'救急車を呼んでください',cat:'emer',lvl:1},
+{id:318,th:'สถานทูต',rom:'sa-thǎan-thûut',k:'サターン トゥート',jp:'大使館',ex_th:'สถานทูตญี่ปุ่นอยู่ที่ไหนครับ',ex_k:'サターン トゥート イープン ユー ティーナイ クラップ',ex_j:'日本大使館はどこですか？',cat:'emer',lvl:1},
+{id:319,th:'ประกันภัย',rom:'bpra-gan-phai',k:'プラガン パイ',jp:'保険',ex_th:'มีประกันภัยการเดินทางครับ',ex_k:'ミー プラガン パイ ガーン ドーン ターン クラップ',ex_j:'旅行保険に入っています',cat:'emer',lvl:2},
+{id:320,th:'สูญหาย',rom:'sǔun-hǎai',k:'スーン ハーイ',jp:'紛失する',ex_th:'หนังสือเดินทางสูญหายครับ',ex_k:'ナンスー ドーン ターン スーン ハーイ クラップ',ex_j:'パスポートをなくしました',cat:'emer',lvl:1},
+{id:321,th:'หนังสือเดินทาง',rom:'nǎng-sǔue-dooen-thaang',k:'ナン スー ドーン ターン',jp:'パスポート',ex_th:'ขอดูหนังสือเดินทางด้วยครับ',ex_k:'コー ドゥー ナン スー ดーย ターน ดวย クラップ',ex_j:'パスポートを見せてください',cat:'emer',lvl:1},
+
+// ── 仕事・社会（work）────────────────────
+{id:322,th:'บริษัท',rom:'boo-ri-sàt',k:'ボーリサット',jp:'会社',ex_th:'ทำงานบริษัทอะไรครับ',ex_k:'タム ガーン ボーリサット アライ クラップ',ex_j:'どんな会社で働いていますか？',cat:'work',lvl:2},
+{id:323,th:'อาชีพ',rom:'aa-chîip',k:'アーチープ',jp:'職業',ex_th:'คุณทำอาชีพอะไรครับ',ex_k:'クン タム アーチープ アライ クラップ',ex_j:'お仕事は何ですか？',cat:'work',lvl:2},
+{id:324,th:'เงินเดือน',rom:'ngoen-duean',k:'グーン ドゥアン',jp:'給料 / 月給',ex_th:'เงินเดือนดีไหมครับ',ex_k:'グーン ドゥアน ดีย マイ クラップ',ex_j:'給料は良いですか？',cat:'work',lvl:3},
+{id:325,th:'ประชุม',rom:'bpra-chum',k:'プラチュム',jp:'会議',ex_th:'ติดประชุมอยู่ครับ',ex_k:'ティット プラチュム ユー クラップ',ex_j:'会議中です',cat:'work',lvl:3},
+{id:326,th:'นามบัตร',rom:'naam-bàt',k:'ナーム バット',jp:'名刺',ex_th:'ขอนามบัตรด้วยได้ไหมครับ',ex_k:'コー ナーム バット ドゥアイ ダイ マイ クラップ',ex_j:'名刺をいただけますか？',cat:'work',lvl:2},
+{id:327,th:'เพื่อนร่วมงาน',rom:'phûean-rûuam-ngaan',k:'プアン ルアム ガーン',jp:'同僚',ex_th:'เพื่อนร่วมงานดีทุกคนครับ',ex_k:'プアン ルアム ガーン ดีย トゥック コン クラップ',ex_j:'同僚は皆良い人です',cat:'work',lvl:3},
+];
+
+// ═══════════════════════════════════════════════
+// STATE
+// ═══════════════════════════════════════════════
+let VIEW='list',LVL='all',CAT='all',Q='';
+let LEARNED=new Set(JSON.parse(localStorage.getItem('thai_learned')||'[]'));
+let FLASH_IDX=0,FLASH_WORDS=[],FLASH_FLIPPED=false;
+
+// ═══════════════════════════════════════════════
+// HELPERS
+// ═══════════════════════════════════════════════
+const LVL_LABEL={1:'★ 必須',2:'★★ 基本',3:'★★★ 実用',4:'★★★★ 上級'};
+const LVL_CLS={1:'lv1',2:'lv2',3:'lv3',4:'lv4'};
+const CAT_LABEL=CATS;
+
+function saveLearned(){localStorage.setItem('thai_learned',JSON.stringify([...LEARNED]));}
+function toggleLearned(id){
+  if(LEARNED.has(id))LEARNED.delete(id);else LEARNED.add(id);
+  saveLearned();updateStats();updateLearnedUI(id);
+}
+function speak(th){
+  if(!('speechSynthesis' in window))return;
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(th);
+  u.lang='th-TH';u.rate=0.85;
+  speechSynthesis.speak(u);
+}
+
+// ═══════════════════════════════════════════════
+// FILTER
+// ═══════════════════════════════════════════════
+function filteredWords(){
+  return W.filter(w=>{
+    if(LVL!=='all'&&String(w.lvl)!==LVL)return false;
+    if(CAT!=='all'&&w.cat!==CAT)return false;
+    if(Q){
+      const q=Q.toLowerCase();
+      if(!w.th.includes(Q)&&!w.jp.toLowerCase().includes(q)&&!w.rom.toLowerCase().includes(q)&&!w.k.includes(Q)&&!w.ex_j.toLowerCase().includes(q))return false;
+    }
+    return true;
+  });
+}
+function applyFilter(){
+  Q=document.getElementById('srch').value.trim();
+  renderCurrent();
+}
+function setLvl(l,btn){
+  LVL=l;
+  document.querySelectorAll('.lbtn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderCurrent();
+}
+function setCat(c){
+  CAT=c;
+  document.querySelectorAll('.cbtn').forEach(b=>b.classList.remove('active'));
+  document.querySelector(`.cbtn[data-cat="${c}"]`).classList.add('active');
+  renderCurrent();
+}
+
+// ═══════════════════════════════════════════════
+// VIEWS
+// ═══════════════════════════════════════════════
+function setView(v){
+  VIEW=v;
+  ['list','grid','flash'].forEach(id=>{
+    document.getElementById(`${id}-view`).style.display='none';
+    document.getElementById(`v${id}`).classList.remove('active');
+  });
+  document.getElementById(`${v}-view`).style.display=v==='list'?'flex':v==='grid'?'grid':'block';
+  document.getElementById(`v${v}`).classList.add('active');
+  renderCurrent();
+}
+
+function renderCurrent(){
+  const words=filteredWords();
+  document.getElementById('scount').textContent=`${words.length}件`;
+  const empty=document.getElementById('empty-msg');
+  if(VIEW==='list')renderList(words);
+  else if(VIEW==='grid')renderGrid(words);
+  else initFlash(words);
+  empty.style.display=words.length===0?'block':'none';
+  updateStats();
+}
+
+// ─── LIST ───────────────────────────────────
+function renderList(words){
+  document.getElementById('list-view').innerHTML=words.map(w=>`
+  <div class="lrow${LEARNED.has(w.id)?' learned':''}" id="lr${w.id}">
+    <div class="lnum">${w.id}</div>
+    <div>
+      <div class="lth">${w.th}</div>
+      <span class="lbadge ${LVL_CLS[w.lvl]}">${LVL_LABEL[w.lvl]}</span>
+    </div>
+    <div class="lrom">${w.rom}</div>
+    <div class="lkana">${w.k}</div>
+    <div class="lmn">${w.jp}</div>
+    <div class="lexbox"><span class="exth">${w.ex_th}</span><br>${w.ex_k}<br>${w.ex_j}</div>
+    <div class="lbtns">
+      <button class="ibtn speak" onclick="speak('${w.th.replace(/'/g,"\\'")}')">🔊</button>
+      <button class="ibtn star${LEARNED.has(w.id)?' on':''}" id="star${w.id}" onclick="toggleLearned(${w.id})">★</button>
+    </div>
+  </div>`).join('');
+}
+
+// ─── GRID ───────────────────────────────────
+function renderGrid(words){
+  document.getElementById('grid-view').innerHTML=words.map(w=>`
+  <div class="gcard${LEARNED.has(w.id)?' learned':''}" id="gc${w.id}">
+    <div class="gc-top">
+      <span class="gc-lvl ${LVL_CLS[w.lvl]}">${LVL_LABEL[w.lvl]}</span>
+      <span class="gc-cat">${CATS[w.cat]}</span>
+    </div>
+    <div class="gc-th">${w.th}</div>
+    <div class="gc-rom">${w.rom}</div>
+    <div class="gc-kana">${w.k}</div>
+    <div class="gc-mn">${w.jp}</div>
+    <div class="gc-ex">
+      <span class="exth">${w.ex_th}</span>
+      <span class="exk">${w.ex_k}</span>
+      <span class="exj">${w.ex_j}</span>
+    </div>
+    <div class="gc-btns">
+      <button class="ibtn speak" onclick="speak('${w.th.replace(/'/g,"\\'")}')">🔊 発音</button>
+      <button class="ibtn star${LEARNED.has(w.id)?' on':''}" id="gstar${w.id}" onclick="toggleLearned(${w.id})">★ 覚えた</button>
+    </div>
+  </div>`).join('');
+}
+
+// ─── FLASH ──────────────────────────────────
+function initFlash(words){
+  FLASH_WORDS=words.length>0?[...words]:[];
+  FLASH_IDX=0;FLASH_FLIPPED=false;
+  showFlashCard();
+}
+function showFlashCard(){
+  if(FLASH_WORDS.length===0)return;
+  FLASH_FLIPPED=false;
+  document.getElementById('flash-card').classList.remove('flipped');
+  const w=FLASH_WORDS[FLASH_IDX];
+  const pct=Math.round((FLASH_IDX/FLASH_WORDS.length)*100);
+  document.getElementById('fp-fill').style.width=pct+'%';
+  document.getElementById('fp-info').textContent=`${FLASH_IDX+1} / ${FLASH_WORDS.length}`;
+  document.getElementById('fp-learned').textContent=`覚えた：${LEARNED.size}語`;
+  document.getElementById('fc-cat').textContent=CATS[w.cat];
+  document.getElementById('fc-th').textContent=w.th;
+  document.getElementById('fc-rom').textContent=w.rom;
+  document.getElementById('fc-kana').textContent=w.k;
+  document.getElementById('fc-mn').textContent=w.jp;
+  document.getElementById('fc-exth').textContent=w.ex_th;
+  document.getElementById('fc-exk').textContent=w.ex_k;
+  document.getElementById('fc-exj').textContent=w.ex_j;
+}
+function flipCard(){
+  FLASH_FLIPPED=!FLASH_FLIPPED;
+  document.getElementById('flash-card').classList.toggle('flipped',FLASH_FLIPPED);
+  if(FLASH_FLIPPED)speak(FLASH_WORDS[FLASH_IDX].th);
+}
+function flashNext(learn){
+  if(FLASH_WORDS.length===0)return;
+  if(learn){LEARNED.add(FLASH_WORDS[FLASH_IDX].id);saveLearned();updateStats();}
+  FLASH_IDX=(FLASH_IDX+1)%FLASH_WORDS.length;
+  showFlashCard();
+}
+function resetFlash(){FLASH_IDX=0;FLASH_FLIPPED=false;showFlashCard();}
+function shuffleFlash(){
+  for(let i=FLASH_WORDS.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[FLASH_WORDS[i],FLASH_WORDS[j]]=[FLASH_WORDS[j],FLASH_WORDS[i]];}
+  FLASH_IDX=0;showFlashCard();
+}
+
+// ─── STATS & LEARNED UI ─────────────────────
+function updateStats(){
+  const total=W.length;
+  const pct=total>0?Math.round((LEARNED.size/total)*100):0;
+  document.getElementById('learnedCount').textContent=LEARNED.size;
+  document.getElementById('prog-fill').style.width=pct+'%';
+  document.getElementById('prog-pct').textContent=pct+'%';
+}
+function updateLearnedUI(id){
+  [`lr${id}`,`gc${id}`].forEach(eid=>{
+    const el=document.getElementById(eid);
+    if(el)el.classList.toggle('learned',LEARNED.has(id));
+  });
+  [`star${id}`,`gstar${id}`].forEach(sid=>{
+    const el=document.getElementById(sid);
+    if(el)el.classList.toggle('on',LEARNED.has(id));
+  });
+}
+
+// ─── CATEGORIES BAR ─────────────────────────
+function renderCats(){
+  const total=W.length;
+  const cats=[{id:'all',label:'🌟 すべて',count:total},...Object.entries(CATS).map(([id,label])=>({id,label,count:W.filter(w=>w.cat===id).length}))];
+  document.getElementById('cats-row').innerHTML=cats.map(c=>`<button class="cbtn${c.id==='all'?' active':''}" data-cat="${c.id}" onclick="setCat('${c.id}')">${c.label}<span class="cn">${c.count}</span></button>`).join('');
+}
+
+// ─── INIT ────────────────────────────────────
+document.getElementById('totalWords').textContent=W.length;
+renderCats();
+renderCurrent();
+updateStats();
+</script>
+</body>
+</html>
